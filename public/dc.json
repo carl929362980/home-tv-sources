@@ -9,18 +9,6 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json"
     },
     {
-      "name": "老刘备",
-      "url": "https://raw.liucn.cc/box/m.json"
-    },
-    {
-      "name": "王二小",
-      "url": "https://d.kstore.dev/download/9280/wex.json"
-    },
-    {
-      "name": "小马",
-      "url": "https://szyyds.cn/tv/x.json"
-    },
-    {
       "name": "小盒子4K",
       "url": "http://xhztv.top/4k.json"
     },
@@ -29,8 +17,20 @@
       "url": "http://xhztv.top/xhz"
     },
     {
+      "name": "老刘备",
+      "url": "https://raw.liucn.cc/box/m.json"
+    },
+    {
       "name": "肥猫",
       "url": "http://肥猫.net/tv"
+    },
+    {
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json"
+    },
+    {
+      "name": "王二小",
+      "url": "https://d.kstore.dev/download/9280/wex.json"
     }
   ]
 }
