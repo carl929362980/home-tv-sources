@@ -145,7 +145,10 @@ def check_vod(item: dict) -> dict:
             return {**item, "ok": False, "reason": f"not a tvbox config, size={len(data)}, head={data[:16]!r}"}
         kind, cfg = parsed
         count = len(cfg.get("urls", [])) if kind == "multi" else len(cfg.get("sites", []))
-        return {**item, "ok": True, "latency": latency, "kind": kind, "count": count}
+        result = {**item, "ok": True, "latency": latency, "kind": kind, "count": count}
+        if kind == "multi":
+            result["sub_urls"] = cfg.get("urls", [])
+        return result
     except Exception as e:
         return {**item, "ok": False, "reason": str(e)}
 
@@ -299,13 +302,35 @@ def main():
     out_dir = Path("public")
     out_dir.mkdir(exist_ok=True)
 
-    # 1. 点播多仓（免测优先排在最前，其余测活后按延迟排序）
+    # 1. 点播多仓（自动展开多仓内的单仓，只把可直接打开的单仓写入 dc.json，按延迟从快到慢排序）
     vod_pinned, vod_candidates = load_vod_sources(cfg)
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        vod_results = list(pool.map(check_vod, vod_candidates))
+        first_results = list(pool.map(check_vod, vod_candidates))
+
+    seen_urls = {r["url"] for r in vod_pinned} | {r["url"] for r in vod_candidates}
+    expanded_candidates: list[dict] = []
+    expanded_multi_count = 0
+    for r in first_results:
+        if r["ok"] and r.get("kind") == "multi":
+            expanded_multi_count += 1
+            for sub in r.get("sub_urls", []):
+                if not isinstance(sub, dict):
+                    continue
+                sub_url = (sub.get("url") or "").strip()
+                sub_name = (sub.get("name") or sub_url).strip()
+                if is_valid_url(sub_url) and sub_url not in seen_urls:
+                    seen_urls.add(sub_url)
+                    expanded_candidates.append({"name": sub_name, "url": sub_url, "pinned": False})
+
+    extra_results: list[dict] = []
+    if expanded_candidates:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+            extra_results = list(pool.map(check_vod, expanded_candidates))
+
+    vod_results = first_results + extra_results
     vod_alive = sorted(
-        (r for r in vod_results if r["ok"]),
-        key=lambda x: (0 if x.get("kind") == "multi" else 1, x["latency"]),
+        (r for r in vod_results if r["ok"] and r.get("kind") == "single"),
+        key=lambda x: x["latency"],
     )
     vod_dead = [r for r in vod_results if not r["ok"]]
     vod_final = vod_pinned + vod_alive
@@ -331,11 +356,11 @@ def main():
         "updated_at": datetime.now(tz_cn).strftime("%Y-%m-%d %H:%M:%S"),
         "vod": {
             "pinned": len(vod_pinned),
+            "expanded_multi": expanded_multi_count,
             "checked_total": len(vod_results),
             "checked_alive": len(vod_alive),
             "checked_dead": len(vod_dead),
-            "alive_multi": sum(1 for r in vod_alive if r.get("kind") == "multi"),
-            "alive_single": sum(1 for r in vod_alive if r.get("kind") == "single"),
+            "alive_single": len(vod_alive),
             "alive_list": [
                 {"name": r["name"], "url": r["url"], "kind": r.get("kind"), "count": r.get("count"), "latency": r["latency"]}
                 for r in vod_alive
