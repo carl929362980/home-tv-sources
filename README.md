@@ -15,24 +15,25 @@
 
 ## 影视仓怎么订阅
 
-在影视仓中分开填写：
+在影视仓中分开填写。优先用 Cloudflare Pages：
 
-| 用途 | 填哪个文件 | 当前可访问地址 |
+| 用途 | 填哪个文件 | 订阅地址 |
 | --- | --- | --- |
-| 点播 / 多仓 | `dc.json` | https://cdn.jsdelivr.net/gh/carl929362980/home-tv-sources@main/public/dc.json |
-| 直播（推荐 TXT） | `live.txt` | https://cdn.jsdelivr.net/gh/carl929362980/home-tv-sources@main/public/live.txt |
-| 直播（M3U） | `live.m3u` | https://cdn.jsdelivr.net/gh/carl929362980/home-tv-sources@main/public/live.m3u |
+| 点播 / 多仓 | `dc.json` | https://carl-home-tv.pages.dev/dc.json |
+| 直播（推荐 TXT） | `live.txt` | https://carl-home-tv.pages.dev/live.txt |
+| 直播（M3U） | `live.m3u` | https://carl-home-tv.pages.dev/live.m3u |
 
-GitHub 原始地址（更新更快，部分网络可能不稳定）：
+备用地址：
 
-- 多仓：https://raw.githubusercontent.com/carl929362980/home-tv-sources/main/public/dc.json
-- 直播 TXT：https://raw.githubusercontent.com/carl929362980/home-tv-sources/main/public/live.txt
-- 直播 M3U：https://raw.githubusercontent.com/carl929362980/home-tv-sources/main/public/live.m3u
-- 体检报告（不必填进客户端）：https://raw.githubusercontent.com/carl929362980/home-tv-sources/main/public/report.json
+- jsDelivr 多仓：https://cdn.jsdelivr.net/gh/carl929362980/home-tv-sources@main/public/dc.json
+- jsDelivr 直播 TXT：https://cdn.jsdelivr.net/gh/carl929362980/home-tv-sources@main/public/live.txt
+- jsDelivr 直播 M3U：https://cdn.jsdelivr.net/gh/carl929362980/home-tv-sources@main/public/live.m3u
+- GitHub raw 多仓：https://raw.githubusercontent.com/carl929362980/home-tv-sources/main/public/dc.json
+- GitHub raw 直播 TXT：https://raw.githubusercontent.com/carl929362980/home-tv-sources/main/public/live.txt
+- GitHub raw 直播 M3U：https://raw.githubusercontent.com/carl929362980/home-tv-sources/main/public/live.m3u
 
-如果之后绑定了 Cloudflare Pages（构建命令留空，输出目录填 `public`），把上表路径换成 `https://<你的域名>.pages.dev/` 下的同名文件即可。
-
-`report.json` 只给自己看最近一次更新时间、可用数量和失效原因。
+体检报告不必填进客户端：https://carl-home-tv.pages.dev/report.json  
+它只显示最近一次更新时间、可用数量和失效原因。
 
 ## `sources.json` 配置说明
 
