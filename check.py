@@ -7,7 +7,7 @@ import urllib.request
 from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse, urlsplit, urlunsplit
 
 TIMEOUT = 10
 LIVE_TIMEOUT = 6
@@ -15,6 +15,40 @@ MAX_WORKERS = 10
 LIVE_WORKERS = 20
 HEADERS = {"User-Agent": "okhttp/3.15"}
 SSL_CTX = ssl._create_unverified_context()
+
+
+def encode_url(url: str) -> str:
+    parts = urlsplit(url)
+    host = parts.hostname or ""
+    if ":" in host:
+        encoded_host = f"[{host}]"
+    else:
+        encoded_host = host.encode("idna").decode("ascii") if host else ""
+
+    auth = ""
+    if parts.username is not None:
+        auth = quote(parts.username, safe="")
+        if parts.password is not None:
+            auth += ":" + quote(parts.password, safe="")
+        auth += "@"
+
+    port = f":{parts.port}" if parts.port is not None else ""
+    netloc = f"{auth}{encoded_host}{port}"
+    path = quote(parts.path, safe="/:@!$&'()*+,;=-._~%")
+    query = quote(parts.query, safe="=&/:@!$'*+,;?-._~%")
+    fragment = quote(parts.fragment, safe="/:@!$&'()*+,;=-._~%")
+    return urlunsplit((parts.scheme, netloc, path, query, fragment))
+
+
+class SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return super().redirect_request(req, fp, code, msg, headers, encode_url(newurl))
+
+
+OPENER = urllib.request.build_opener(
+    urllib.request.HTTPSHandler(context=SSL_CTX),
+    SafeRedirectHandler(),
+)
 
 
 def is_valid_url(url: str) -> bool:
@@ -26,8 +60,8 @@ def is_valid_url(url: str) -> bool:
 
 def fetch_bytes(url: str, max_bytes: int = 256 * 1024, timeout: int = TIMEOUT) -> tuple[int, bytes, int]:
     start = time.monotonic()
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
+    req = urllib.request.Request(encode_url(url), headers=HEADERS)
+    with OPENER.open(req, timeout=timeout) as resp:
         status = getattr(resp, "status", 200)
         data = resp.read(max_bytes)
     latency_ms = int((time.monotonic() - start) * 1000)
