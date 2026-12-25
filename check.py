@@ -7,6 +7,7 @@ import urllib.request
 from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from urllib.parse import urlparse
 
 TIMEOUT = 10
 LIVE_TIMEOUT = 6
@@ -14,6 +15,13 @@ MAX_WORKERS = 10
 LIVE_WORKERS = 20
 HEADERS = {"User-Agent": "okhttp/3.15"}
 SSL_CTX = ssl._create_unverified_context()
+
+
+def is_valid_url(url: str) -> bool:
+    if not url.startswith(("http://", "https://")):
+        return False
+    host = (urlparse(url).hostname or "").lower()
+    return host not in ("", "example.com", "www.example.com")
 
 
 def fetch_bytes(url: str, max_bytes: int = 256 * 1024, timeout: int = TIMEOUT) -> tuple[int, bytes, int]:
@@ -34,18 +42,24 @@ def parse_loose_json(raw: bytes) -> dict:
 
 # ---------------- 1. 点播多仓逻辑 ----------------
 
-def load_vod_candidates(cfg: dict) -> list[dict]:
-    merged: dict[str, str] = {}
+def load_vod_sources(cfg: dict) -> tuple[list[dict], list[dict]]:
+    pinned_map: dict[str, str] = {}
+    for item in cfg.get("pinned_urls", []):
+        url = (item.get("url") or "").strip()
+        name = (item.get("name") or url).strip()
+        if is_valid_url(url):
+            pinned_map.setdefault(url, name)
 
+    candidate_map: dict[str, str] = {}
     for item in cfg.get("urls", []):
         url = (item.get("url") or "").strip()
         name = (item.get("name") or url).strip()
-        if url.startswith(("http://", "https://")):
-            merged.setdefault(url, name)
+        if is_valid_url(url) and url not in pinned_map:
+            candidate_map.setdefault(url, name)
 
     for multi_url in cfg.get("upstream_multi", []):
         multi_url = (multi_url or "").strip()
-        if not multi_url.startswith(("http://", "https://")):
+        if not is_valid_url(multi_url):
             continue
         try:
             status, raw, _ = fetch_bytes(multi_url, max_bytes=1024 * 1024)
@@ -55,12 +69,14 @@ def load_vod_candidates(cfg: dict) -> list[dict]:
             for item in data.get("urls", []):
                 url = (item.get("url") or "").strip()
                 name = (item.get("name") or url).strip()
-                if url.startswith(("http://", "https://")):
-                    merged.setdefault(url, name)
+                if is_valid_url(url) and url not in pinned_map:
+                    candidate_map.setdefault(url, name)
         except Exception as e:
             print(f"[跳过上游多仓] {multi_url} -> {e}")
 
-    return [{"name": name, "url": url} for url, name in merged.items()]
+    pinned = [{"name": name, "url": url, "pinned": True} for url, name in pinned_map.items()]
+    candidates = [{"name": name, "url": url, "pinned": False} for url, name in candidate_map.items()]
+    return pinned, candidates
 
 
 def check_vod(item: dict) -> dict:
@@ -94,7 +110,7 @@ def parse_m3u(text: str) -> list[dict]:
                 "name": name or "未命名",
                 "logo": logo_m.group(1).strip() if logo_m else "",
             }
-        elif not line.startswith("#") and line.startswith(("http://", "https://")):
+        elif not line.startswith("#") and is_valid_url(line):
             info = meta or {"group": "默认分组", "name": "未命名", "logo": ""}
             channels.append({**info, "url": line})
             meta = None
@@ -116,40 +132,69 @@ def parse_txt(text: str) -> list[dict]:
             name = name.strip() or "未命名"
             for u in urls_part.split("#"):
                 u = u.strip()
-                if u.startswith(("http://", "https://")):
+                if is_valid_url(u):
                     channels.append({"group": current_group, "name": name, "logo": "", "url": u})
     return channels
 
 
-def load_live_candidates(cfg: dict) -> list[dict]:
-    merged: dict[str, dict] = {}
+def fetch_live_list(src_url: str) -> list[dict]:
+    status, raw, _ = fetch_bytes(src_url, max_bytes=5 * 1024 * 1024)
+    if status != 200:
+        return []
+    text = raw.decode("utf-8", errors="ignore").lstrip("\ufeff")
+    return parse_m3u(text) if "#EXTM3U" in text[:200] or "#EXTINF:" in text else parse_txt(text)
 
-    for ch in cfg.get("live_channels", []):
+
+def load_live_sources(cfg: dict) -> tuple[list[dict], list[dict]]:
+    pinned_map: dict[str, dict] = {}
+
+    for ch in cfg.get("pinned_live_channels", []):
         url = (ch.get("url") or "").strip()
-        if url.startswith(("http://", "https://")):
-            merged.setdefault(url, {
+        if is_valid_url(url):
+            pinned_map.setdefault(url, {
                 "group": (ch.get("group") or "默认分组").strip(),
                 "name": (ch.get("name") or "未命名").strip(),
                 "logo": (ch.get("logo") or "").strip(),
                 "url": url,
+                "pinned": True,
+                "latency": -1,
+            })
+
+    for src_url in cfg.get("pinned_live_sources", []):
+        src_url = (src_url or "").strip()
+        if not is_valid_url(src_url):
+            continue
+        try:
+            for item in fetch_live_list(src_url):
+                pinned_map.setdefault(item["url"], {**item, "pinned": True, "latency": -1})
+        except Exception as e:
+            print(f"[跳过免测直播源列表] {src_url} -> {e}")
+
+    candidate_map: dict[str, dict] = {}
+
+    for ch in cfg.get("live_channels", []):
+        url = (ch.get("url") or "").strip()
+        if is_valid_url(url) and url not in pinned_map:
+            candidate_map.setdefault(url, {
+                "group": (ch.get("group") or "默认分组").strip(),
+                "name": (ch.get("name") or "未命名").strip(),
+                "logo": (ch.get("logo") or "").strip(),
+                "url": url,
+                "pinned": False,
             })
 
     for src_url in cfg.get("live_sources", []):
         src_url = (src_url or "").strip()
-        if not src_url.startswith(("http://", "https://")):
+        if not is_valid_url(src_url):
             continue
         try:
-            status, raw, _ = fetch_bytes(src_url, max_bytes=5 * 1024 * 1024)
-            if status != 200:
-                continue
-            text = raw.decode("utf-8", errors="ignore").lstrip("\ufeff")
-            items = parse_m3u(text) if "#EXTM3U" in text[:200] or "#EXTINF:" in text else parse_txt(text)
-            for item in items:
-                merged.setdefault(item["url"], item)
+            for item in fetch_live_list(src_url):
+                if item["url"] not in pinned_map:
+                    candidate_map.setdefault(item["url"], {**item, "pinned": False})
         except Exception as e:
-            print(f"[跳过直播源列表] {src_url} -> {e}")
+            print(f"[跳过待测直播源列表] {src_url} -> {e}")
 
-    return list(merged.values())
+    return list(pinned_map.values()), list(candidate_map.values())
 
 
 def check_live(ch: dict) -> dict:
@@ -166,15 +211,16 @@ def check_live(ch: dict) -> dict:
         return {**ch, "ok": False, "reason": str(e)}
 
 
-def write_live_files(out_dir: Path, alive_live: list[dict]):
+def write_live_files(out_dir: Path, final_live: list[dict]):
     groups: dict[str, list[dict]] = defaultdict(list)
-    for ch in alive_live:
+    for ch in final_live:
         groups[ch["group"]].append(ch)
 
     m3u_lines = ['#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"']
     txt_lines = []
 
     for group_name, items in groups.items():
+        # 同频道内：免测（latency=-1）优先，其余按延迟从小到大排序
         items.sort(key=lambda x: (x["name"], x["latency"]))
         txt_lines.append(f"{group_name},#genre#")
         for ch in items:
@@ -195,49 +241,53 @@ def main():
     out_dir = Path("public")
     out_dir.mkdir(exist_ok=True)
 
-    # 1. 检测点播多仓
-    vod_candidates = load_vod_candidates(cfg)
+    # 1. 点播多仓（免测优先排在最前，其余测活后按延迟排序）
+    vod_pinned, vod_candidates = load_vod_sources(cfg)
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         vod_results = list(pool.map(check_vod, vod_candidates))
     vod_alive = sorted((r for r in vod_results if r["ok"]), key=lambda x: x["latency"])
     vod_dead = [r for r in vod_results if not r["ok"]]
+    vod_final = vod_pinned + vod_alive
 
     (out_dir / "dc.json").write_text(
-        json.dumps({"urls": [{"name": r["name"], "url": r["url"]} for r in vod_alive]}, ensure_ascii=False, indent=2),
+        json.dumps({"urls": [{"name": r["name"], "url": r["url"]} for r in vod_final]}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
 
-    # 2. 检测直播源
-    live_candidates = load_live_candidates(cfg)
+    # 2. 直播源（免测保留 + 待测过滤）
+    live_pinned, live_candidates = load_live_sources(cfg)
     with concurrent.futures.ThreadPoolExecutor(max_workers=LIVE_WORKERS) as pool:
         live_results = list(pool.map(check_live, live_candidates))
     live_alive = [r for r in live_results if r["ok"]]
     live_dead = [r for r in live_results if not r["ok"]]
+    live_final = live_pinned + live_alive
 
-    write_live_files(out_dir, live_alive)
+    write_live_files(out_dir, live_final)
 
     # 3. 写体检报告
     tz_cn = timezone(timedelta(hours=8))
     report = {
         "updated_at": datetime.now(tz_cn).strftime("%Y-%m-%d %H:%M:%S"),
         "vod": {
-            "total": len(vod_results),
-            "alive": len(vod_alive),
-            "dead": len(vod_dead),
+            "pinned": len(vod_pinned),
+            "checked_total": len(vod_results),
+            "checked_alive": len(vod_alive),
+            "checked_dead": len(vod_dead),
             "dead_list": [{"name": r["name"], "url": r["url"], "reason": r["reason"]} for r in vod_dead],
         },
         "live": {
-            "total": len(live_results),
-            "alive": len(live_alive),
-            "dead": len(live_dead),
+            "pinned": len(live_pinned),
+            "checked_total": len(live_results),
+            "checked_alive": len(live_alive),
+            "checked_dead": len(live_dead),
         },
     }
     (out_dir / "report.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
-    print(f"点播仓：共 {len(vod_results)}，可用 {len(vod_alive)}，失效 {len(vod_dead)}")
-    print(f"直播台：共 {len(live_results)}，可用 {len(live_alive)}，失效 {len(live_dead)}")
+    print(f"点播仓：免测保留 {len(vod_pinned)}，待测 {len(vod_results)}（可用 {len(vod_alive)}，失效 {len(vod_dead)}）")
+    print(f"直播台：免测保留 {len(live_pinned)}，待测 {len(live_results)}（可用 {len(live_alive)}，失效 {len(live_dead)}）")
 
 
 if __name__ == "__main__":
