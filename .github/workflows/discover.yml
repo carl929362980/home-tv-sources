@@ -1,0 +1,40 @@
+name: Auto Discover Sources
+
+on:
+  schedule:
+    - cron: "0 19 * * *" # 每天北京时间 03:00 自动执行（早于 04:00 的巡检）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Discover and vet new sources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python discover.py
+
+      - name: Refresh outputs if sources changed
+        run: |
+          if git diff --quiet -- sources.json; then
+            echo "sources.json 未变化，跳过巡检"
+          else
+            python check.py
+          fi
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources.json state.json candidates.json public/
+          git diff --cached --quiet || git commit -m "chore: auto discover candidate sources"
+          git push
