@@ -40,8 +40,11 @@ PROMOTE_STREAK = 3      # 连续通过次数
 PROMOTE_DAYS = 2        # 至少跨几个自然日
 PROMOTE_PER_RUN = 5     # 每次最多晋升几个，防刷屏
 RETIRE_FAILS = 5        # 连续失败次数 -> 退役
+DEMOTE_FAILS = 10       # 自动晋升源连续失败次数 -> 降级移出 sources.json
+PRUNE_FAILS = 15        # 退役源连续失败次数 -> 从 state.json 彻底清理
+DUPLICATE_KEEP_DAYS = 14  # duplicate 记录保留天数
 HISTORY_KEEP = 10       # 每个候选保留最近 N 条记录
-MAX_CANDIDATES = 400    # 候选池上限，超出不再收录新候选
+MAX_CANDIDATES = 400    # 活跃候选池（watching/retired）上限
 
 SEARCH_QUERIES = [
     "tvbox in:name,description",
@@ -155,6 +158,7 @@ def discover_from_github(known: set[str]) -> dict[str, dict]:
                         add(dl, Path(it["name"]).stem, f"聚合仓:{repo}/{d}")
 
     # 2) 仓库搜索
+    self_repo = (os.environ.get("GITHUB_REPOSITORY") or "").strip().lower()
     seen_repos: set[str] = set()
     for q in SEARCH_QUERIES:
         api = (
@@ -169,7 +173,7 @@ def discover_from_github(known: set[str]) -> dict[str, dict]:
             continue
         for repo in data.get("items", []):
             full = repo.get("full_name") or ""
-            if not full or full in seen_repos or repo.get("archived") or repo.get("fork"):
+            if not full or full in seen_repos or full.lower() == self_repo or repo.get("archived") or repo.get("fork"):
                 continue
             seen_repos.add(full)
             if not is_recent(repo.get("pushed_at") or "", RECENT_DAYS):
@@ -203,8 +207,11 @@ def discover_from_github(known: set[str]) -> dict[str, dict]:
 def config_signature(kind: str, cfg: dict) -> str:
     """内容指纹：镜像/代理转发同一份配置时指纹相同，用于去重。"""
     if kind == "multi":
-        parts = sorted(str(u).strip() for u in cfg.get("urls", []) or [])
-        basis = "multi|" + "|".join(parts)
+        parts = sorted(
+            canon(u.get("url", "")) if isinstance(u, dict) else canon(str(u))
+            for u in (cfg.get("urls") or [])
+        )
+        basis = "multi|" + "|".join(p for p in parts if p)
     else:
         keys = sorted(str(s.get("key", "")) for s in cfg.get("sites", []) or [] if isinstance(s, dict))
         basis = "single|" + str(cfg.get("spider", "")) + "|" + ",".join(keys)
@@ -339,9 +346,29 @@ def main():
     if not args.no_github:
         discovered |= discover_from_github(known)
 
+    # 清理长期退役或过期的 duplicate 记录，避免候选池被僵尸条目占满
+    today_dt = now_cn().date()
+    pruned = 0
+    for key in list(candidates.keys()):
+        entry = candidates[key]
+        st = entry.get("status")
+        if st == "retired" and entry.get("streak_fail", 0) >= PRUNE_FAILS:
+            del candidates[key]
+            pruned += 1
+        elif st == "duplicate":
+            ref_date_str = (entry.get("history") or [{}])[-1].get("date") or entry.get("first_seen") or ""
+            try:
+                ref_dt = datetime.strptime(ref_date_str, DATE_FMT).date()
+                if (today_dt - ref_dt).days >= DUPLICATE_KEEP_DAYS:
+                    del candidates[key]
+                    pruned += 1
+            except Exception:
+                pass
+
+    active_pool_count = sum(1 for e in candidates.values() if e.get("status") in ("watching", "retired"))
     new_count = 0
     for key, info in discovered.items():
-        if key in candidates or len(candidates) >= MAX_CANDIDATES:
+        if key in candidates or active_pool_count >= MAX_CANDIDATES:
             continue
         candidates[key] = {
             "name": clean_name(info["name"]),
@@ -354,12 +381,22 @@ def main():
             "days_ok": [],
             "history": [],
         }
+        active_pool_count += 1
         new_count += 1
 
-    print(f"发现新候选 {new_count} 个，候选池共 {len(candidates)} 个")
+    print(f"发现新候选 {new_count} 个，清理过期/死链 {pruned} 个，活跃候选 {active_pool_count} 个，总记录 {len(candidates)} 个")
 
-    # ---- 测活（watching / retired 都测） ----
-    to_vet = {k: v for k, v in candidates.items() if v.get("status") in ("watching", "retired")}
+    # ---- 测活（watching / retired + 自动晋升且未置顶的 promoted 源） ----
+    pinned_keys = {
+        canon(item.get("url") or "")
+        for item in (cfg.get("pinned_urls") or [])
+        if check.is_valid_url((item.get("url") or "").strip())
+    }
+    to_vet = {
+        k: v for k, v in candidates.items()
+        if v.get("status") in ("watching", "retired")
+        or (v.get("status") == "promoted" and v.get("promoted_at") and k not in pinned_keys)
+    }
     results: dict[str, dict] = {}
     if to_vet:
         with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
@@ -367,6 +404,8 @@ def main():
             for fut in concurrent.futures.as_completed(futs):
                 results[futs[fut]] = fut.result()
 
+    demoted_now: list[str] = []
+    demoted_keys: set[str] = set()
     for key, r in results.items():
         entry = candidates[key]
         entry["name"] = clean_name(entry.get("name") or "")
@@ -392,8 +431,19 @@ def main():
             entry["streak_pass"] = 0
             entry["streak_fail"] = entry.get("streak_fail", 0) + 1
             entry["days_ok"] = []
-            if entry.get("status") != "promoted" and entry["streak_fail"] >= RETIRE_FAILS:
+            if entry.get("status") == "promoted" and entry.get("promoted_at") and entry["streak_fail"] >= DEMOTE_FAILS:
                 entry["status"] = "retired"
+                demoted_keys.add(key)
+                demoted_now.append(f"{entry.get('name')} <{entry['url']}>")
+            elif entry.get("status") != "promoted" and entry["streak_fail"] >= RETIRE_FAILS:
+                entry["status"] = "retired"
+
+    if demoted_keys and not args.dry_run:
+        cfg["urls"] = [
+            it for it in (cfg.get("urls") or [])
+            if canon((it.get("url") or "").strip()) not in demoted_keys
+        ]
+        known -= demoted_keys
 
     # ---- 内容去重：与已收录源或更快候选同指纹的标记 duplicate，冻结不再晋升 ----
     active_sigs = active_signatures(cfg)
@@ -458,6 +508,8 @@ def main():
 
     print(f"测活 {len(results)} 个：通过 {sum(1 for r in results.values() if r['ok'])}，失败 {sum(1 for r in results.values() if not r['ok'])}，本次内容去重 {dup_now} 个")
     print(f"本次晋升 {len(promoted_now)} 个：" + ("；".join(promoted_now) if promoted_now else "无"))
+    if demoted_now:
+        print(f"本次降级移出 {len(demoted_now)} 个：" + "；".join(demoted_now))
     # 打印当前池内状态概览
     for status in ("watching", "retired"):
         rows = [f"  {e.get('name')}({e.get('streak_pass', 0)}/3) {e['url']}" for k, e in sorted(candidates.items()) if e.get("status") == status]
