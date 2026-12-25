@@ -369,6 +369,7 @@ def main():
 
     for key, r in results.items():
         entry = candidates[key]
+        entry["name"] = clean_name(entry.get("name") or "")
         entry["history"].append({
             "date": today,
             "ok": r["ok"],
