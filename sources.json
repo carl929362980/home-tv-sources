@@ -1,6 +1,39 @@
 {
   "pinned_urls": [],
-  "urls": [],
+  "urls": [
+    {
+      "name": "GitHub聚合多仓",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json"
+    },
+    {
+      "name": "GitHub聚合多仓-加速",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json"
+    },
+    {
+      "name": "肥猫",
+      "url": "http://肥猫.net/tv"
+    },
+    {
+      "name": "老刘备",
+      "url": "https://raw.liucn.cc/box/m.json"
+    },
+    {
+      "name": "王二小",
+      "url": "https://d.kstore.dev/download/9280/wex.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json"
+    },
+    {
+      "name": "小盒子4K",
+      "url": "http://xhztv.top/4k.json"
+    },
+    {
+      "name": "小盒子单仓",
+      "url": "http://xhztv.top/xhz"
+    }
+  ],
   "upstream_multi": [],
   "pinned_live_sources": [],
   "pinned_live_channels": [],

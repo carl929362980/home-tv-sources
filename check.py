@@ -68,10 +68,28 @@ def fetch_bytes(url: str, max_bytes: int = 256 * 1024, timeout: int = TIMEOUT) -
     return status, data, latency_ms
 
 
-def parse_loose_json(raw: bytes) -> dict:
+def parse_loose_json(raw: bytes):
     text = raw.decode("utf-8", errors="ignore").lstrip("\ufeff")
     text = re.sub(r"(?m)^\s*//.*$", "", text)
-    return json.loads(text)
+    # strict=False 容忍字符串内的原始控制字符（部分国内配置含未转义换行）
+    return json.loads(text, strict=False)
+
+
+def classify_config(raw: bytes) -> tuple[str, dict] | None:
+    """识别点播配置类型：multi=多仓（含 urls 列表），single=单仓（含 sites 列表）。"""
+    try:
+        data = parse_loose_json(raw)
+    except Exception:
+        return None
+    if not isinstance(data, dict):
+        return None
+    urls = data.get("urls")
+    if isinstance(urls, list) and urls:
+        return "multi", data
+    sites = data.get("sites")
+    if isinstance(sites, list) and sites:
+        return "single", data
+    return None
 
 
 # ---------------- 1. 点播多仓逻辑 ----------------
@@ -116,12 +134,18 @@ def load_vod_sources(cfg: dict) -> tuple[list[dict], list[dict]]:
 def check_vod(item: dict) -> dict:
     url = item["url"]
     try:
-        status, data, latency = fetch_bytes(url)
+        status, data, latency = fetch_bytes(url, max_bytes=512 * 1024)
+        if status != 200:
+            return {**item, "ok": False, "reason": f"status={status}"}
         head = data[:256].lstrip().lower()
-        is_html = head.startswith((b"<!doctype html", b"<html"))
-        if status == 200 and len(data) > 20 and not is_html:
-            return {**item, "ok": True, "latency": latency}
-        return {**item, "ok": False, "reason": f"status={status}, size={len(data)}, html={is_html}"}
+        if head.startswith((b"<!doctype html", b"<html")):
+            return {**item, "ok": False, "reason": f"html page, size={len(data)}"}
+        parsed = classify_config(data)
+        if not parsed:
+            return {**item, "ok": False, "reason": f"not a tvbox config, size={len(data)}, head={data[:16]!r}"}
+        kind, cfg = parsed
+        count = len(cfg.get("urls", [])) if kind == "multi" else len(cfg.get("sites", []))
+        return {**item, "ok": True, "latency": latency, "kind": kind, "count": count}
     except Exception as e:
         return {**item, "ok": False, "reason": str(e)}
 
@@ -279,7 +303,10 @@ def main():
     vod_pinned, vod_candidates = load_vod_sources(cfg)
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         vod_results = list(pool.map(check_vod, vod_candidates))
-    vod_alive = sorted((r for r in vod_results if r["ok"]), key=lambda x: x["latency"])
+    vod_alive = sorted(
+        (r for r in vod_results if r["ok"]),
+        key=lambda x: (0 if x.get("kind") == "multi" else 1, x["latency"]),
+    )
     vod_dead = [r for r in vod_results if not r["ok"]]
     vod_final = vod_pinned + vod_alive
 
@@ -307,6 +334,12 @@ def main():
             "checked_total": len(vod_results),
             "checked_alive": len(vod_alive),
             "checked_dead": len(vod_dead),
+            "alive_multi": sum(1 for r in vod_alive if r.get("kind") == "multi"),
+            "alive_single": sum(1 for r in vod_alive if r.get("kind") == "single"),
+            "alive_list": [
+                {"name": r["name"], "url": r["url"], "kind": r.get("kind"), "count": r.get("count"), "latency": r["latency"]}
+                for r in vod_alive
+            ],
             "dead_list": [{"name": r["name"], "url": r["url"], "reason": r["reason"]} for r in vod_dead],
         },
         "live": {

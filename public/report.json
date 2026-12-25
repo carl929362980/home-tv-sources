@@ -1,16 +1,76 @@
 {
-  "updated_at": "2026-12-25 16:49:29",
+  "updated_at": "2026-12-25 17:04:22",
   "vod": {
     "pinned": 0,
-    "checked_total": 0,
-    "checked_alive": 0,
+    "checked_total": 8,
+    "checked_alive": 8,
     "checked_dead": 0,
+    "alive_multi": 2,
+    "alive_single": 6,
+    "alive_list": [
+      {
+        "name": "GitHub聚合多仓",
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json",
+        "kind": "multi",
+        "count": 9,
+        "latency": 65
+      },
+      {
+        "name": "GitHub聚合多仓-加速",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json",
+        "kind": "multi",
+        "count": 9,
+        "latency": 213
+      },
+      {
+        "name": "老刘备",
+        "url": "https://raw.liucn.cc/box/m.json",
+        "kind": "single",
+        "count": 234,
+        "latency": 82
+      },
+      {
+        "name": "王二小",
+        "url": "https://d.kstore.dev/download/9280/wex.json",
+        "kind": "single",
+        "count": 99,
+        "latency": 141
+      },
+      {
+        "name": "小马",
+        "url": "https://szyyds.cn/tv/x.json",
+        "kind": "single",
+        "count": 62,
+        "latency": 231
+      },
+      {
+        "name": "小盒子4K",
+        "url": "http://xhztv.top/4k.json",
+        "kind": "single",
+        "count": 53,
+        "latency": 502
+      },
+      {
+        "name": "小盒子单仓",
+        "url": "http://xhztv.top/xhz",
+        "kind": "single",
+        "count": 54,
+        "latency": 866
+      },
+      {
+        "name": "肥猫",
+        "url": "http://肥猫.net/tv",
+        "kind": "single",
+        "count": 43,
+        "latency": 1122
+      }
+    ],
     "dead_list": []
   },
   "live": {
     "pinned": 0,
     "checked_total": 159,
-    "checked_alive": 74,
-    "checked_dead": 85
+    "checked_alive": 64,
+    "checked_dead": 95
   }
 }
