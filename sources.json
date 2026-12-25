@@ -1,14 +1,11 @@
 {
   "pinned_urls": [],
-  "urls": [
-    {
-      "name": "示例单仓A",
-      "url": "https://example.com/a.json"
-    }
-  ],
+  "urls": [],
   "upstream_multi": [],
   "pinned_live_sources": [],
   "pinned_live_channels": [],
-  "live_sources": [],
+  "live_sources": [
+    "https://iptv-org.github.io/iptv/countries/cn.m3u"
+  ],
   "live_channels": []
 }
