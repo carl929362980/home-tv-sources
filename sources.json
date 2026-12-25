@@ -1,0 +1,21 @@
+{
+  "urls": [
+    {
+      "name": "示例单仓A",
+      "url": "https://example.com/a.json"
+    }
+  ],
+  "upstream_multi": [
+    "https://example.com/upstream-dc.json"
+  ],
+  "live_sources": [
+    "https://example.com/sample-live.m3u"
+  ],
+  "live_channels": [
+    {
+      "group": "家里IPTV",
+      "name": "CCTV-1",
+      "url": "http://example.com/live/cctv1.m3u8"
+    }
+  ]
+}

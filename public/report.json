@@ -1,0 +1,14 @@
+{
+  "updated_at": "",
+  "vod": {
+    "total": 0,
+    "alive": 0,
+    "dead": 0,
+    "dead_list": []
+  },
+  "live": {
+    "total": 0,
+    "alive": 0,
+    "dead": 0
+  }
+}
