@@ -52,6 +52,26 @@
     {
       "name": "寳盒",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
+    },
+    {
+      "name": "心魔",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+    },
+    {
+      "name": "CandyMu",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
+    },
+    {
+      "name": "VIP",
+      "url": "https://jiekou.netlify.app/svip.json"
+    },
+    {
+      "name": "小凯",
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json"
+    },
+    {
+      "name": "all",
+      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/all.json"
     }
   ],
   "upstream_multi": [],
