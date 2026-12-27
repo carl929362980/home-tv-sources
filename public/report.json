@@ -1,181 +1,213 @@
 {
-  "updated_at": "2026-12-27 07:25:44",
+  "updated_at": "2026-12-28 06:46:15",
   "vod": {
     "pinned": 0,
     "expanded_multi": 2,
-    "checked_total": 27,
-    "checked_alive": 23,
-    "checked_dead": 0,
-    "alive_single": 23,
+    "checked_total": 32,
+    "checked_alive": 26,
+    "checked_dead": 2,
+    "alive_single": 26,
     "alive_list": [
       {
-        "name": "月光",
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
+        "name": "dxawi",
+        "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json",
         "kind": "single",
-        "count": 77,
-        "latency": 50
+        "count": 48,
+        "latency": 35
       },
       {
-        "name": "🚀高天流云",
-        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+        "name": "jiajia_xiaosha",
+        "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_xiaosha.json",
         "kind": "single",
-        "count": 298,
-        "latency": 78
-      },
-      {
-        "name": "小马",
-        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json",
-        "kind": "single",
-        "count": 62,
-        "latency": 112
+        "count": 127,
+        "latency": 42
       },
       {
         "name": "寳盒",
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
         "kind": "single",
         "count": 77,
-        "latency": 116
-      },
-      {
-        "name": "VIP",
-        "url": "https://jiekou.netlify.app/svip.json",
-        "kind": "single",
-        "count": 246,
-        "latency": 126
+        "latency": 51
       },
       {
         "name": "心魔",
         "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
         "kind": "single",
         "count": 151,
-        "latency": 129
-      },
-      {
-        "name": "小盒子4K",
-        "url": "http://xhztv.top/4k.json",
-        "kind": "single",
-        "count": 53,
-        "latency": 171
-      },
-      {
-        "name": "肥猫",
-        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
-        "kind": "single",
-        "count": 43,
-        "latency": 175
+        "latency": 51
       },
       {
         "name": "CandyMu",
         "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
         "kind": "single",
         "count": 64,
-        "latency": 183
+        "latency": 51
       },
       {
-        "name": "Clun",
-        "url": "https://clun.top/box.json",
+        "name": "月光",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
         "kind": "single",
-        "count": 110,
-        "latency": 197
+        "count": 77,
+        "latency": 55
       },
       {
-        "name": "4K小盒子",
-        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
+        "name": "🚀高天流云",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
         "kind": "single",
-        "count": 53,
-        "latency": 200
-      },
-      {
-        "name": "小盒子单仓",
-        "url": "http://xhztv.top/xhz",
-        "kind": "single",
-        "count": 54,
-        "latency": 214
-      },
-      {
-        "name": "老刘备",
-        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
-        "kind": "single",
-        "count": 234,
-        "latency": 217
-      },
-      {
-        "name": "小盒子单仓",
-        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json",
-        "kind": "single",
-        "count": 54,
-        "latency": 218
-      },
-      {
-        "name": "王二小",
-        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
-        "kind": "single",
-        "count": 99,
-        "latency": 238
-      },
-      {
-        "name": "讴歌",
-        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
-        "kind": "single",
-        "count": 12,
-        "latency": 245
-      },
-      {
-        "name": "all",
-        "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/all.json",
-        "kind": "single",
-        "count": 545,
-        "latency": 269
-      },
-      {
-        "name": "肥猫",
-        "url": "http://肥猫.net/tv",
-        "kind": "single",
-        "count": 43,
-        "latency": 404
-      },
-      {
-        "name": "老刘备",
-        "url": "https://raw.liucn.cc/box/m.json",
-        "kind": "single",
-        "count": 234,
-        "latency": 429
+        "count": 298,
+        "latency": 70
       },
       {
         "name": "小凯",
         "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
         "kind": "single",
         "count": 28,
-        "latency": 829
+        "latency": 97
       },
       {
-        "name": "🚀讴歌线路",
-        "url": "http://tv.nxog.top/m/111.php?ou=公众号欧歌",
+        "name": "小盒子4K",
+        "url": "http://xhztv.top/4k.json",
+        "kind": "single",
+        "count": 53,
+        "latency": 100
+      },
+      {
+        "name": "Clun",
+        "url": "https://clun.top/box.json",
+        "kind": "single",
+        "count": 110,
+        "latency": 107
+      },
+      {
+        "name": "讴歌",
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
         "kind": "single",
         "count": 12,
-        "latency": 837
+        "latency": 120
       },
       {
         "name": "小马",
-        "url": "https://szyyds.cn/tv/x.json",
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json",
         "kind": "single",
         "count": 62,
-        "latency": 932
+        "latency": 121
+      },
+      {
+        "name": "肥猫",
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
+        "kind": "single",
+        "count": 43,
+        "latency": 124
+      },
+      {
+        "name": "老刘备",
+        "url": "https://raw.liucn.cc/box/m.json",
+        "kind": "single",
+        "count": 234,
+        "latency": 126
+      },
+      {
+        "name": "4K小盒子",
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
+        "kind": "single",
+        "count": 53,
+        "latency": 127
+      },
+      {
+        "name": "王二小",
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
+        "kind": "single",
+        "count": 99,
+        "latency": 129
+      },
+      {
+        "name": "老刘备",
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
+        "kind": "single",
+        "count": 234,
+        "latency": 137
+      },
+      {
+        "name": "小盒子单仓",
+        "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json",
+        "kind": "single",
+        "count": 123,
+        "latency": 137
+      },
+      {
+        "name": "小盒子单仓",
+        "url": "http://xhztv.top/xhz",
+        "kind": "single",
+        "count": 123,
+        "latency": 178
+      },
+      {
+        "name": "VIP",
+        "url": "https://jiekou.netlify.app/svip.json",
+        "kind": "single",
+        "count": 246,
+        "latency": 297
+      },
+      {
+        "name": "请勿贩卖",
+        "url": "http://zhangqun1818.serv00.net/zq/api.json",
+        "kind": "single",
+        "count": 19,
+        "latency": 634
       },
       {
         "name": "王二小",
         "url": "https://d.kstore.dev/download/9280/wex.json",
         "kind": "single",
         "count": 99,
-        "latency": 1193
+        "latency": 652
+      },
+      {
+        "name": "肥猫",
+        "url": "http://肥猫.net/tv",
+        "kind": "single",
+        "count": 43,
+        "latency": 747
+      },
+      {
+        "name": "小马",
+        "url": "https://szyyds.cn/tv/x.json",
+        "kind": "single",
+        "count": 62,
+        "latency": 845
+      },
+      {
+        "name": "all",
+        "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/all.json",
+        "kind": "single",
+        "count": 614,
+        "latency": 1322
+      },
+      {
+        "name": "🚀讴歌线路",
+        "url": "http://tv.nxog.top/m/111.php?ou=公众号欧歌",
+        "kind": "single",
+        "count": 12,
+        "latency": 1545
       }
     ],
-    "dead_list": []
+    "dead_list": [
+      {
+        "name": "jiajia_jieluntan",
+        "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_jieluntan.json",
+        "reason": "HTTP Error 503: Backend.max_conn reached"
+      },
+      {
+        "name": "dongli",
+        "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dongli.json",
+        "reason": "HTTP Error 503: Backend.max_conn reached"
+      }
+    ]
   },
   "live": {
     "pinned": 0,
     "checked_total": 158,
-    "checked_alive": 76,
-    "checked_dead": 82
+    "checked_alive": 74,
+    "checked_dead": 84
   }
 }

@@ -72,6 +72,26 @@
     {
       "name": "all",
       "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/all.json"
+    },
+    {
+      "name": "请勿贩卖",
+      "url": "http://zhangqun1818.serv00.net/zq/api.json"
+    },
+    {
+      "name": "jiajia_jieluntan",
+      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_jieluntan.json"
+    },
+    {
+      "name": "jiajia_xiaosha",
+      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_xiaosha.json"
+    },
+    {
+      "name": "dongli",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dongli.json"
+    },
+    {
+      "name": "dxawi",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json"
     }
   ],
   "upstream_multi": [],

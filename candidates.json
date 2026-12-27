@@ -1,161 +1,61 @@
 {
-  "updated_at": "2026-12-27 06:35:25",
+  "updated_at": "2026-12-28 06:45:36",
   "watching": [
-    {
-      "name": "请勿贩卖",
-      "url": "http://zhangqun1818.serv00.net/zq/api.json",
-      "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 请勿贩卖📚在线",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 19,
-        "latency": 543
-      }
-    },
-    {
-      "name": "jiajia_jieluntan",
-      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_jieluntan.json",
-      "origin": "GitHub:1333555777/workbuddy-ysc-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 50,
-        "latency": 148
-      }
-    },
-    {
-      "name": "jiajia_xiaosha",
-      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_xiaosha.json",
-      "origin": "GitHub:1333555777/workbuddy-ysc-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 127,
-        "latency": 125
-      }
-    },
     {
       "name": "tvbox_multi",
       "url": "https://raw.githubusercontent.com/25175/tvyuan/master/tvbox_multi.json",
       "origin": "GitHub:25175/tvyuan",
       "streak_pass": 0,
-      "streak_fail": 1,
+      "streak_fail": 2,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
-      }
-    },
-    {
-      "name": "dongli",
-      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dongli.json",
-      "origin": "GitHub:58285474/tvbox",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 93,
-        "latency": 134
-      }
-    },
-    {
-      "name": "dxawi",
-      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json",
-      "origin": "GitHub:58285474/tvbox",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 48,
-        "latency": 101
       }
     },
     {
       "name": "easy",
       "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/easy.json",
       "origin": "GitHub:58285474/tvbox",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 123,
-        "latency": 113
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "fantaiying",
       "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/fantaiying.json",
       "origin": "GitHub:58285474/tvbox",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 49,
-        "latency": 137
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "aggregate",
       "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/aggregate.json",
       "origin": "GitHub:JianghaoPi/my-tvbox-sources",
-      "streak_pass": 3,
+      "streak_pass": 4,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
-        "count": 47,
-        "latency": 191
+        "count": 153,
+        "latency": 419
       }
     },
     {
@@ -163,12 +63,12 @@
       "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/fongmi.json",
       "origin": "GitHub:JianghaoPi/my-tvbox-sources",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "too few sites (2)"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -176,10 +76,10 @@
       "url": "https://raw.githubusercontent.com/LDeom/TVBox-Config/main/output/history/api/1a9ed2acc377051a/20261120T055356Z_1a9ed2acc377051a.json",
       "origin": "GitHub:LDeom/TVBox-Config",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -189,12 +89,12 @@
       "url": "https://raw.githubusercontent.com/LDeom/TVBox-Config/main/output/history/api/1a9ed2acc377051a/20261120T055422Z_1a9ed2acc377051a.json",
       "origin": "GitHub:LDeom/TVBox-Config",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -202,10 +102,10 @@
       "url": "https://raw.githubusercontent.com/LDeom/TVBox-Config/main/output/history/api/3244395857987950.json",
       "origin": "GitHub:LDeom/TVBox-Config",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -215,12 +115,12 @@
       "url": "https://raw.githubusercontent.com/LDeom/TVBox-Config/main/output/history/api/3244395857987950/20261120T053527Z_3244395857987950.json",
       "origin": "GitHub:LDeom/TVBox-Config",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -228,10 +128,10 @@
       "url": "https://raw.githubusercontent.com/LDeom/TVBox-Config/main/output/history/api/3244395857987950/20261120T053830Z_3244395857987950.json",
       "origin": "GitHub:LDeom/TVBox-Config",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -241,10 +141,49 @@
       "url": "https://raw.githubusercontent.com/LDeom/TVBox-Config/main/output/history/api/3244395857987950/20261120T054901Z_3244395857987950.json",
       "origin": "GitHub:LDeom/TVBox-Config",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "not a tvbox config"
+      }
+    },
+    {
+      "name": "badge",
+      "url": "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/badge.json",
+      "origin": "GitHub:Lightconer/TVBox-Sources",
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
+      "last": {
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
+      }
+    },
+    {
+      "name": "status",
+      "url": "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/status.json",
+      "origin": "GitHub:Lightconer/TVBox-Sources",
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
+      "last": {
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "not a tvbox config"
+      }
+    },
+    {
+      "name": "tvbox",
+      "url": "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/tvbox.json",
+      "origin": "GitHub:Lightconer/TVBox-Sources",
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
+      "last": {
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -253,72 +192,62 @@
       "name": "单仓聚合",
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/单仓聚合.json",
       "origin": "聚合仓:Lightconer/tvbox-ysc-config/output",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
-        "count": 556,
-        "latency": 121
+        "count": 624,
+        "latency": 1580
       }
     },
     {
       "name": "config",
       "url": "https://raw.githubusercontent.com/Zhufei8889/yingshicang-config/main/output/config.json",
       "origin": "GitHub:Zhufei8889/yingshicang-config",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
-        "count": 890,
-        "latency": 232
+        "count": 960,
+        "latency": 495
       }
     },
     {
       "name": "multi",
       "url": "https://raw.githubusercontent.com/Zhufei8889/yingshicang-config/main/output/multi.json",
       "origin": "GitHub:Zhufei8889/yingshicang-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "multi",
-        "count": 8,
-        "latency": 144
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "sige",
       "url": "https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/sige.json",
       "origin": "GitHub:aa3151036158/tvbox-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 207,
-        "latency": 158
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -326,156 +255,136 @@
       "url": "https://raw.githubusercontent.com/adminouyang/231006/main/tvbox/%E5%BD%B1%E8%A7%86%E4%BB%93%E5%BA%93.json",
       "origin": "GitHub:adminouyang/231006",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "tvbox-multi",
       "url": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/tvbox-multi.json",
       "origin": "GitHub:ailin5204/tvbox-hub",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "multi",
-        "count": 4,
-        "latency": 142
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "multi",
       "url": "https://raw.githubusercontent.com/akiivi/libretv-sources/main/multi.json",
       "origin": "GitHub:akiivi/libretv-sources",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "multi",
-        "count": 6,
-        "latency": 146
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "cainisi",
       "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/cainisi.json",
       "origin": "GitHub:ccttyylab/ys-sources",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 37,
-        "latency": 143
+        "latency": 322
       }
     },
     {
       "name": "fantaiying",
       "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/fantaiying.json",
       "origin": "GitHub:ccttyylab/ys-sources",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 53,
-        "latency": 150
+        "latency": 289
       }
     },
     {
       "name": "hezimii",
       "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/hezimii.json",
       "origin": "GitHub:ccttyylab/ys-sources",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 29,
-        "latency": 148
+        "latency": 161
       }
     },
     {
       "name": "jianpian",
       "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/jianpian.json",
       "origin": "GitHub:ccttyylab/ys-sources",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 36,
-        "latency": 122
+        "latency": 230
       }
     },
     {
       "name": "multi",
       "url": "https://raw.githubusercontent.com/clvr024/tvbox-pub/main/sub/multi.json",
       "origin": "GitHub:clvr024/tvbox-pub",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "multi",
-        "count": 5,
-        "latency": 139
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "adult_cms",
       "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/adult_cms.json",
       "origin": "GitHub:devatvmo/tvbox-subscription",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 152,
-        "latency": 150
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -483,10 +392,10 @@
       "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/adult_status.json",
       "origin": "GitHub:devatvmo/tvbox-subscription",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -495,18 +404,18 @@
       "name": "cms",
       "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/cms.json",
       "origin": "GitHub:devatvmo/tvbox-subscription",
-      "streak_pass": 2,
+      "streak_pass": 3,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 77,
-        "latency": 158
+        "latency": 171
       }
     },
     {
@@ -514,12 +423,12 @@
       "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/cms_status.json",
       "origin": "GitHub:devatvmo/tvbox-subscription",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -527,10 +436,10 @@
       "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/status.json",
       "origin": "GitHub:devatvmo/tvbox-subscription",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -539,71 +448,67 @@
       "name": "tvbox",
       "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/tvbox.json",
       "origin": "GitHub:devatvmo/tvbox-subscription",
-      "streak_pass": 2,
+      "streak_pass": 3,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 220,
-        "latency": 123
+        "latency": 994
       }
     },
     {
       "name": "multi",
       "url": "https://raw.githubusercontent.com/fanyang8013/tvbox-auto/main/dist/multi.json",
       "origin": "GitHub:fanyang8013/tvbox-auto",
-      "streak_pass": 1,
+      "streak_pass": 2,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "multi",
         "count": 8,
-        "latency": 143
+        "latency": 161
       }
     },
     {
       "name": "shiguang",
       "url": "https://raw.githubusercontent.com/freeformgrit/tvbox-config/main/output/shiguang.json",
       "origin": "GitHub:freeformgrit/tvbox-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "multi",
-        "count": 54,
-        "latency": 145
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "tinghao",
       "url": "https://raw.githubusercontent.com/freeformgrit/tvbox-config/main/output/tinghao.json",
       "origin": "GitHub:freeformgrit/tvbox-config",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "multi",
         "count": 32,
-        "latency": 149
+        "latency": 275
       }
     },
     {
@@ -611,156 +516,131 @@
       "url": "https://raw.githubusercontent.com/hnnwb/tvapi_plus/main/catalog/vod-multi.json",
       "origin": "GitHub:hnnwb/tvapi_plus",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "multi",
       "url": "https://raw.githubusercontent.com/jeffwxg118-beep/tvbox-config/main/multi.json",
       "origin": "GitHub:jeffwxg118-beep/tvbox-config",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "multi",
         "count": 7,
-        "latency": 142
+        "latency": 283
       }
     },
     {
       "name": "citong",
       "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json",
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 165,
-        "latency": 182
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "fish",
       "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fish.json",
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 101,
-        "latency": 137
+        "latency": 121
       }
     },
     {
       "name": "gao_js",
       "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json",
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 298,
-        "latency": 182
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "ghproxy_net_raw_githubusercontent_com",
       "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/ghproxy_net_raw_githubusercontent_com.json",
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 126,
-        "latency": 182
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "hccx",
       "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/hccx.json",
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 68,
-        "latency": 143
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "flytv",
       "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/flytv.json",
       "origin": "GitHub:junhong044/tvbox-ysc-config",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 16,
-        "latency": 140
+        "latency": 335
       }
     },
     {
       "name": "ouge",
       "url": "https://raw.githubusercontent.com/kousei416/tvbox-ysc-config/main/output/ouge.json",
       "origin": "GitHub:kousei416/tvbox-ysc-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 12,
-        "latency": 146
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -768,10 +648,10 @@
       "url": "https://raw.githubusercontent.com/kygsmsc/tvbox-config/main/output/cache.json",
       "origin": "GitHub:kygsmsc/tvbox-config",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -780,18 +660,13 @@
       "name": "multi",
       "url": "https://raw.githubusercontent.com/kygsmsc/tvbox-config/main/output/multi.json",
       "origin": "GitHub:kygsmsc/tvbox-config",
-      "streak_pass": 2,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "multi",
-        "count": 76,
-        "latency": 97
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -799,10 +674,10 @@
       "url": "https://raw.githubusercontent.com/kygsmsc/tvbox-config/main/output/shield.json",
       "origin": "GitHub:kygsmsc/tvbox-config",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -811,18 +686,18 @@
       "name": "single",
       "url": "https://raw.githubusercontent.com/kygsmsc/tvbox-config/main/output/single.json",
       "origin": "GitHub:kygsmsc/tvbox-config",
-      "streak_pass": 2,
+      "streak_pass": 3,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 400,
-        "latency": 149
+        "latency": 134
       }
     },
     {
@@ -830,120 +705,105 @@
       "url": "https://raw.githubusercontent.com/kygsmsc/tvbox-config/main/output/status.json",
       "origin": "GitHub:kygsmsc/tvbox-config",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "laoliubei",
       "url": "https://raw.githubusercontent.com/lcy0330/tvbox-config/main/output/laoliubei.json",
       "origin": "GitHub:lcy0330/tvbox-config",
-      "streak_pass": 3,
+      "streak_pass": 4,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 234,
-        "latency": 139
+        "latency": 418
       }
     },
     {
       "name": "qist-all",
       "url": "https://raw.githubusercontent.com/lcy0330/tvbox-config/main/output/qist-all.json",
       "origin": "GitHub:lcy0330/tvbox-config",
-      "streak_pass": 3,
+      "streak_pass": 4,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "multi",
         "count": 12,
-        "latency": 83
+        "latency": 116
       }
     },
     {
       "name": "qist_0821",
       "url": "https://raw.githubusercontent.com/lcy0330/tvbox-config/main/output/qist_0821.json",
       "origin": "GitHub:lcy0330/tvbox-config",
-      "streak_pass": 3,
+      "streak_pass": 4,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 77,
-        "latency": 118
+        "latency": 142
       }
     },
     {
       "name": "qist_0825",
       "url": "https://raw.githubusercontent.com/lcy0330/tvbox-config/main/output/qist_0825.json",
       "origin": "GitHub:lcy0330/tvbox-config",
-      "streak_pass": 3,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 135,
-        "latency": 142
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "qist_0826",
       "url": "https://raw.githubusercontent.com/lcy0330/tvbox-config/main/output/qist_0826.json",
       "origin": "GitHub:lcy0330/tvbox-config",
-      "streak_pass": 3,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 54,
-        "latency": 132
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "qist_0827",
       "url": "https://raw.githubusercontent.com/lcy0330/tvbox-config/main/output/qist_0827.json",
       "origin": "GitHub:lcy0330/tvbox-config",
-      "streak_pass": 3,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 32,
-        "latency": 134
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -951,190 +811,167 @@
       "url": "https://raw.githubusercontent.com/lkm888/tvyuan/master/tvbox_multi.json",
       "origin": "GitHub:lkm888/tvyuan",
       "streak_pass": 0,
+      "streak_fail": 2,
+      "days_ok": [],
+      "last": {
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
+      }
+    },
+    {
+      "name": "badge",
+      "url": "https://raw.githubusercontent.com/p11348/TVBox-Sources/main/output/badge.json",
+      "origin": "GitHub:p11348/TVBox-Sources",
+      "streak_pass": 0,
       "streak_fail": 1,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
     },
     {
-      "name": "黄色仓库cc",
-      "url": "https://raw.githubusercontent.com/nzsm/tvbox-server/main/69/mov/json/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93cc.json",
-      "origin": "GitHub:nzsm/tvbox-server",
+      "name": "status",
+      "url": "https://raw.githubusercontent.com/p11348/TVBox-Sources/main/output/status.json",
+      "origin": "GitHub:p11348/TVBox-Sources",
       "streak_pass": 0,
-      "streak_fail": 4,
+      "streak_fail": 1,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
-      "name": "黄色仓库xyz",
-      "url": "https://raw.githubusercontent.com/nzsm/tvbox-server/main/69/mov/json/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93xyz.json",
-      "origin": "GitHub:nzsm/tvbox-server",
+      "name": "tvbox",
+      "url": "https://raw.githubusercontent.com/p11348/TVBox-Sources/main/output/tvbox.json",
+      "origin": "GitHub:p11348/TVBox-Sources",
       "streak_pass": 0,
-      "streak_fail": 4,
+      "streak_fail": 1,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
-      }
-    },
-    {
-      "name": "黄色仓库cc",
-      "url": "https://raw.githubusercontent.com/nzsm/tvbox-server/main/mov/json/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93cc.json",
-      "origin": "GitHub:nzsm/tvbox-server",
-      "streak_pass": 0,
-      "streak_fail": 4,
-      "days_ok": [],
-      "last": {
-        "date": "2026-12-27",
-        "ok": false,
-        "reason": "not a tvbox config"
-      }
-    },
-    {
-      "name": "黄色仓库xyz",
-      "url": "https://raw.githubusercontent.com/nzsm/tvbox-server/main/mov/json/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93xyz.json",
-      "origin": "GitHub:nzsm/tvbox-server",
-      "streak_pass": 0,
-      "streak_fail": 4,
-      "days_ok": [],
-      "last": {
-        "date": "2026-12-27",
-        "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "multi",
       "url": "https://raw.githubusercontent.com/xingheyewang/tvbox-config/main/output/multi.json",
       "origin": "GitHub:xingheyewang/tvbox-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "multi",
-        "count": 76,
-        "latency": 121
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "single",
       "url": "https://raw.githubusercontent.com/xingheyewang/tvbox-config/main/output/single.json",
       "origin": "GitHub:xingheyewang/tvbox-config",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 400,
-        "latency": 214
+        "latency": 297
       }
     },
     {
       "name": "aowu",
       "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/aowu.json",
       "origin": "GitHub:xycvip/tvbox-ysc-config",
-      "streak_pass": 6,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "last": {
-        "date": "2026-12-27",
-        "ok": true,
-        "kind": "single",
-        "count": 88,
-        "latency": 103
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
       "name": "baohe",
       "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/baohe.json",
       "origin": "GitHub:xycvip/tvbox-ysc-config",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 70,
-        "latency": 138
+        "latency": 148
       }
     },
     {
       "name": "feimao",
       "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/feimao.json",
       "origin": "GitHub:xycvip/tvbox-ysc-config",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 43,
-        "latency": 131
+        "latency": 1056
       }
     },
     {
       "name": "动漫城",
       "url": "https://www.yingm.cc/dm/dm.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 动漫城📚在线",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 27,
-        "latency": 840
+        "latency": 763
       }
     },
     {
       "name": "挺好",
       "url": "https://ztha.top/TVBox/thdjk.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 挺好📚在线",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 48,
-        "latency": 1358
+        "latency": 1089
       }
     }
   ],
@@ -1143,32 +980,50 @@
       "name": "🚀讴歌线路",
       "url": "http://tv.nxog.top/m/111.php?ou=公众号欧歌",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀讴歌线路",
-      "streak_pass": 4,
+      "streak_pass": 5,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 12,
-        "latency": 402
+        "latency": 2972
+      }
+    },
+    {
+      "name": "请勿贩卖",
+      "url": "http://zhangqun1818.serv00.net/zq/api.json",
+      "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 请勿贩卖📚在线",
+      "streak_pass": 3,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "last": {
+        "date": "2026-12-28",
+        "ok": true,
+        "kind": "single",
+        "count": 19,
+        "latency": 443
       }
     },
     {
       "name": "Clun",
       "url": "https://clun.top/box.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > Clun📚在线",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 110,
@@ -1179,68 +1034,68 @@
       "name": "🚀高天流云",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀高天流云",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 298,
-        "latency": 106
+        "latency": 113
       }
     },
     {
       "name": "月光",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 月光📚在线",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 77,
-        "latency": 112
+        "latency": 133
       }
     },
     {
       "name": "寳盒",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 寳盒📚在线",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 77,
-        "latency": 110
+        "latency": 161
       }
     },
     {
       "name": "心魔",
       "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 心魔📚在线",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 151,
@@ -1251,72 +1106,144 @@
       "name": "CandyMu",
       "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > CandyMu📚在线",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 64,
-        "latency": 48
+        "latency": 257
       }
     },
     {
       "name": "VIP",
       "url": "https://jiekou.netlify.app/svip.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > VIP📚在线",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 246,
-        "latency": 203
+        "latency": 111
       }
     },
     {
       "name": "小凯",
       "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 小凯📚在线",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 28,
-        "latency": 154
+        "latency": 951
       }
     },
     {
       "name": "all",
       "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/all.json",
       "origin": "GitHub:1333555777/workbuddy-ysc-config",
-      "streak_pass": 6,
+      "streak_pass": 7,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
-        "count": 545,
-        "latency": 295
+        "count": 614,
+        "latency": 58
+      }
+    },
+    {
+      "name": "jiajia_jieluntan",
+      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_jieluntan.json",
+      "origin": "GitHub:1333555777/workbuddy-ysc-config",
+      "streak_pass": 7,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "last": {
+        "date": "2026-12-28",
+        "ok": true,
+        "kind": "single",
+        "count": 50,
+        "latency": 258
+      }
+    },
+    {
+      "name": "jiajia_xiaosha",
+      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_xiaosha.json",
+      "origin": "GitHub:1333555777/workbuddy-ysc-config",
+      "streak_pass": 7,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "last": {
+        "date": "2026-12-28",
+        "ok": true,
+        "kind": "single",
+        "count": 127,
+        "latency": 638
+      }
+    },
+    {
+      "name": "dongli",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dongli.json",
+      "origin": "GitHub:58285474/tvbox",
+      "streak_pass": 3,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "last": {
+        "date": "2026-12-28",
+        "ok": true,
+        "kind": "single",
+        "count": 93,
+        "latency": 282
+      }
+    },
+    {
+      "name": "dxawi",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json",
+      "origin": "GitHub:58285474/tvbox",
+      "streak_pass": 3,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "last": {
+        "date": "2026-12-28",
+        "ok": true,
+        "kind": "single",
+        "count": 48,
+        "latency": 907
       }
     }
   ],
@@ -1326,10 +1253,10 @@
       "url": "http://2883.kstore.space/nzk/nzk0722.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > D佬📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 401: "
       }
@@ -1339,10 +1266,10 @@
       "url": "http://74.120.175.78/JK/XYQTVBox/dj.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 短剧📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error timed out>"
       }
@@ -1352,10 +1279,10 @@
       "url": "http://fmys.top/fmys.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 驸马📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: Not Found"
       }
@@ -1365,10 +1292,10 @@
       "url": "http://hb.小虎斑.site:25252/仅供测试",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 小虎斑📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1377,17 +1304,18 @@
       "name": "俊佬",
       "url": "http://home.jundie.top:81/top98.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 俊佬📚在线",
-      "streak_pass": 1,
+      "streak_pass": 2,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": true,
         "kind": "single",
         "count": 24,
-        "latency": 1007
+        "latency": 911
       }
     },
     {
@@ -1395,10 +1323,10 @@
       "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 分享📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1408,10 +1336,10 @@
       "url": "http://jiduo.3116598.xyz",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 短剧📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "html page"
       }
@@ -1421,10 +1349,10 @@
       "url": "http://miqk.cc/小米/DEMO.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 小米📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -3] Temporary failure in name resolution>"
       }
@@ -1434,10 +1362,10 @@
       "url": "http://mzjk.top/禁止贩卖",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀宝盒线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -1447,10 +1375,10 @@
       "url": "http://ok321.top/ok",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > O  K📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -5] No address associated with hostname>"
       }
@@ -1460,10 +1388,10 @@
       "url": "http://tjf1100.serv00.net/",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 传说📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1473,10 +1401,10 @@
       "url": "http://tv.laohu.cool/tvbox.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 老虎📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -1486,10 +1414,10 @@
       "url": "http://tv.nxog.top/m",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🍳挺好丨讴歌线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 403: Forbidden"
       }
@@ -1499,10 +1427,10 @@
       "url": "http://www.mpanso.com/小米/DEMO.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀小米线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: Not Found"
       }
@@ -1512,10 +1440,10 @@
       "url": "http://www.饭太硬.cc/tv",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🍨饭硬专线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1525,10 +1453,10 @@
       "url": "http://xn--b9w.l5.ca/",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 公子📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -1538,10 +1466,10 @@
       "url": "http://我不是.摸鱼儿.com",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀摸鱼线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1551,10 +1479,10 @@
       "url": "http://肥猫.com",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 肥猫📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "html page"
       }
@@ -1564,10 +1492,10 @@
       "url": "https://4708.kstore.space/svip/svip.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀拾光线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 401: "
       }
@@ -1577,10 +1505,10 @@
       "url": "https://6492.kstore.space/xnf/xnf.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 小脑斧📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 401: "
       }
@@ -1590,10 +1518,10 @@
       "url": "https://9877.kstore.space/AnotherD/api.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 潇洒📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: "
       }
@@ -1603,10 +1531,10 @@
       "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 喵影视📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: Not Found"
       }
@@ -1616,10 +1544,10 @@
       "url": "https://chuanshuo.77blog.cn/tv.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 传说📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno 104] Connection reset by peer>"
       }
@@ -1629,10 +1557,10 @@
       "url": "https://cnb.cool/fish2018/pg/-/git/raw/master/jsm.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > PG📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 403: Forbidden"
       }
@@ -1642,10 +1570,10 @@
       "url": "https://cnb.cool/fish2018/zx/-/git/raw/master/FongMi.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 真訫📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 403: Forbidden"
       }
@@ -1655,10 +1583,10 @@
       "url": "https://d.kstore.dev/download/8975/刺刺专用音乐接口.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 刺刺📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: Not Found"
       }
@@ -1668,10 +1596,10 @@
       "url": "https://fmbox.cc",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 星辰📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 403: Forbidden"
       }
@@ -1681,10 +1609,10 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/PizazzGY/TVBox/main/api.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 各种网盘📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: Not Found"
       }
@@ -1694,10 +1622,10 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 雷霆📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1707,10 +1635,10 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 南风📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1720,10 +1648,10 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com/leevi0709/one/main/jsm.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 多多📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: Not Found"
       }
@@ -1733,10 +1661,10 @@
       "url": "https://gh-proxy.com/raw.githubusercontent.com/yuanwangokk-1/TV-BOX/refs/heads/main/drpys/jsm.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 特别📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: Not Found"
       }
@@ -1746,10 +1674,10 @@
       "url": "https://gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 备用📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -1759,12 +1687,12 @@
       "url": "https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀One线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 403: Forbidden"
       }
     },
     {
@@ -1772,10 +1700,10 @@
       "url": "https://git.acwing.com/999/tvbox/-/raw/main/%E5%BD%B1%E8%A7%86.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 琉芸📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 403: Forbidden"
       }
@@ -1785,10 +1713,10 @@
       "url": "https://git.acwing.com/lkq0379/zjys/-/raw/main/zjys.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀剪影线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 403: Forbidden"
       }
@@ -1798,10 +1726,10 @@
       "url": "https://git.acwing.com/lw0704/66/-/raw/master/jjzx.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀刘伟线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 403: Forbidden"
       }
@@ -1811,10 +1739,10 @@
       "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 蓝天📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 423: Locked"
       }
@@ -1824,10 +1752,10 @@
       "url": "https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 青龙📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 423: Locked"
       }
@@ -1837,10 +1765,10 @@
       "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀老刘线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -1850,10 +1778,10 @@
       "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀南风线路",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -1863,10 +1791,10 @@
       "url": "https://gitlab.com/duomv/dzhipy/-/raw/main/index.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 道长📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: Not Found"
       }
@@ -1876,10 +1804,10 @@
       "url": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 黄金📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1889,10 +1817,10 @@
       "url": "https://hb.xyyh.online/tvbox",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀小虎斑线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -1902,10 +1830,10 @@
       "url": "https://qu.ax/uanw.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 蜂蜜📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "html page"
       }
@@ -1915,10 +1843,10 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/shield.json",
       "origin": "聚合仓:Lightconer/tvbox-ysc-config/output",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1928,10 +1856,10 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/status.json",
       "origin": "聚合仓:Lightconer/tvbox-ysc-config/output",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1941,12 +1869,12 @@
       "url": "https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/shield.json",
       "origin": "GitHub:aa3151036158/tvbox-config",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -1954,12 +1882,12 @@
       "url": "https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/status.json",
       "origin": "GitHub:aa3151036158/tvbox-config",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -1967,10 +1895,10 @@
       "url": "https://raw.githubusercontent.com/freeformgrit/tvbox-config/main/output/shield.json",
       "origin": "GitHub:freeformgrit/tvbox-config",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -1980,12 +1908,12 @@
       "url": "https://raw.githubusercontent.com/guangcheng9/live-video/main/docs/%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90/%E8%B0%83%E7%A0%94%E8%AF%81%E6%8D%AE/2026-12-09/%E4%BB%A3%E7%A0%81%E4%BB%93%E5%BA%93%E5%85%83%E6%95%B0%E6%8D%AE.json",
       "origin": "GitHub:guangcheng9/live-video",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -1993,12 +1921,12 @@
       "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc.json",
       "origin": "GitHub:junhong044/tvbox-ysc-config",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "too few sites (3)"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -2006,12 +1934,12 @@
       "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc_status.json",
       "origin": "GitHub:junhong044/tvbox-ysc-config",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
-        "reason": "not a tvbox config"
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -2019,12 +1947,64 @@
       "url": "https://raw.githubusercontent.com/kousei416/tvbox-ysc-config/main/output/shield.json",
       "origin": "GitHub:kousei416/tvbox-ysc-config",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
+      }
+    },
+    {
+      "name": "黄色仓库cc",
+      "url": "https://raw.githubusercontent.com/nzsm/tvbox-server/main/69/mov/json/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93cc.json",
+      "origin": "GitHub:nzsm/tvbox-server",
+      "streak_pass": 0,
+      "streak_fail": 5,
+      "days_ok": [],
+      "last": {
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
+      }
+    },
+    {
+      "name": "黄色仓库xyz",
+      "url": "https://raw.githubusercontent.com/nzsm/tvbox-server/main/69/mov/json/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93xyz.json",
+      "origin": "GitHub:nzsm/tvbox-server",
+      "streak_pass": 0,
+      "streak_fail": 5,
+      "days_ok": [],
+      "last": {
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
+      }
+    },
+    {
+      "name": "黄色仓库cc",
+      "url": "https://raw.githubusercontent.com/nzsm/tvbox-server/main/mov/json/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93cc.json",
+      "origin": "GitHub:nzsm/tvbox-server",
+      "streak_pass": 0,
+      "streak_fail": 5,
+      "days_ok": [],
+      "last": {
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "not a tvbox config"
+      }
+    },
+    {
+      "name": "黄色仓库xyz",
+      "url": "https://raw.githubusercontent.com/nzsm/tvbox-server/main/mov/json/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93xyz.json",
+      "origin": "GitHub:nzsm/tvbox-server",
+      "streak_pass": 0,
+      "streak_fail": 5,
+      "days_ok": [],
+      "last": {
+        "date": "2026-12-28",
+        "ok": false,
+        "reason": "HTTP Error 503: Backend.max_conn reached"
       }
     },
     {
@@ -2032,10 +2012,10 @@
       "url": "https://raw.githubusercontent.com/xingheyewang/tvbox-config/main/output/cache.json",
       "origin": "GitHub:xingheyewang/tvbox-config",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -2045,10 +2025,10 @@
       "url": "https://raw.githubusercontent.com/xingheyewang/tvbox-config/main/output/shield.json",
       "origin": "GitHub:xingheyewang/tvbox-config",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -2058,10 +2038,10 @@
       "url": "https://raw.githubusercontent.com/xingheyewang/tvbox-config/main/output/status.json",
       "origin": "GitHub:xingheyewang/tvbox-config",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "not a tvbox config"
       }
@@ -2071,10 +2051,10 @@
       "url": "https://xn--8owq8u.com/tv/",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 毒盒📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -5] No address associated with hostname>"
       }
@@ -2084,10 +2064,10 @@
       "url": "https://xn--biib-rp5imh.v.nxog.top/apitv.php",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 欧歌备用📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 404: Not Found"
       }
@@ -2097,10 +2077,10 @@
       "url": "https://欧歌.v.nxog.top/m/",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 欧歌📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "HTTP Error 403: Forbidden"
       }
@@ -2110,10 +2090,10 @@
       "url": "https://乐哥.xyz/TV/Zy.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 乐哥📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -2123,10 +2103,10 @@
       "url": "https://乐哥.xyz/Ting/Tshu.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 听书📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -2136,10 +2116,10 @@
       "url": "https://乐哥.xyz/dj.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 剧场📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -2149,10 +2129,10 @@
       "url": "https://龙伊.top",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 龙伊📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "html page"
       }
@@ -2162,10 +2142,10 @@
       "url": "https://yydsys.top/duo",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 多多📚在线",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "html page"
       }
@@ -2175,10 +2155,10 @@
       "url": "https://zthaa.top/th/api.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 📛公众号丨挺好分享",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno 111] Connection refused>"
       }
@@ -2188,10 +2168,10 @@
       "url": "https://zthaa.top/thzx/th.json",
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🌠公众号丨挺好专享",
       "streak_pass": 0,
-      "streak_fail": 6,
+      "streak_fail": 7,
       "days_ok": [],
       "last": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "ok": false,
         "reason": "<urlopen error [Errno 111] Connection refused>"
       }
