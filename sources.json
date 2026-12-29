@@ -92,6 +92,26 @@
     {
       "name": "dxawi",
       "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json"
+    },
+    {
+      "name": "俊佬",
+      "url": "http://home.jundie.top:81/top98.json"
+    },
+    {
+      "name": "aggregate",
+      "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/aggregate.json"
+    },
+    {
+      "name": "单仓聚合",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/单仓聚合.json"
+    },
+    {
+      "name": "config",
+      "url": "https://raw.githubusercontent.com/Zhufei8889/yingshicang-config/main/output/config.json"
+    },
+    {
+      "name": "cainisi",
+      "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/cainisi.json"
     }
   ],
   "upstream_multi": [],

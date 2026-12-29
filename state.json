@@ -297,7 +297,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -334,6 +334,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
       ]
     },
@@ -343,11 +348,11 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > VIP📚在线",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -398,6 +403,13 @@
           "kind": "single",
           "count": 246,
           "latency": 111
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 246,
+          "latency": 121
         }
       ],
       "sig": "a0c98639bcb305aafa144f1939cbb60c",
@@ -410,7 +422,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -447,6 +459,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "<urlopen error [Errno -3] Temporary failure in name resolution>"
         }
       ]
     },
@@ -456,11 +473,11 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 动漫城📚在线",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -511,6 +528,13 @@
           "kind": "single",
           "count": 27,
           "latency": 763
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 27,
+          "latency": 590
         }
       ],
       "sig": "df61bdd21769ade2e156c171e1dc5eea"
@@ -522,7 +546,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -557,6 +581,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 404: Not Found"
         }
@@ -569,7 +598,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -604,6 +633,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 401: "
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 401: "
         }
@@ -616,7 +650,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -651,6 +685,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -663,7 +702,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -698,6 +737,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 404: "
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 404: "
         }
@@ -710,7 +754,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -745,6 +789,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "html page"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "html page"
         }
@@ -757,7 +806,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -792,6 +841,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 403: Forbidden"
         }
@@ -804,7 +858,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -839,6 +893,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
@@ -851,7 +910,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -888,6 +947,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
       ]
     },
@@ -897,11 +961,11 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > Clun📚在线",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -952,6 +1016,13 @@
           "kind": "single",
           "count": 110,
           "latency": 133
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 110,
+          "latency": 82
         }
       ],
       "sig": "59a29a05a56cac54278f53799d4db114",
@@ -964,7 +1035,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1001,6 +1072,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "<urlopen error [Errno -5] No address associated with hostname>"
         }
       ]
     },
@@ -1009,12 +1085,12 @@
       "url": "http://home.jundie.top:81/top98.json",
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 俊佬📚在线",
       "first_seen": "2026-12-25",
-      "status": "retired",
-      "streak_pass": 2,
+      "status": "promoted",
+      "streak_pass": 3,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -1055,9 +1131,17 @@
           "kind": "single",
           "count": 24,
           "latency": 911
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 24,
+          "latency": 613
         }
       ],
-      "sig": "04bdd71e2d2d4df7ca6f9a57283f3b93"
+      "sig": "04bdd71e2d2d4df7ca6f9a57283f3b93",
+      "promoted_at": "2026-12-29"
     },
     "http://74.120.175.78/JK/XYQTVBox/dj.json": {
       "name": "短剧",
@@ -1066,7 +1150,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1101,6 +1185,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error timed out>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error timed out>"
         }
@@ -1113,7 +1202,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1148,6 +1237,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 404: Not Found"
         }
@@ -1160,7 +1254,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1195,6 +1289,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -1236,7 +1335,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1273,6 +1372,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "<urlopen error [Errno -5] No address associated with hostname>"
         }
       ]
     },
@@ -1282,11 +1386,11 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 心魔📚在线",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -1337,6 +1441,13 @@
           "kind": "single",
           "count": 151,
           "latency": 84
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 151,
+          "latency": 176
         }
       ],
       "sig": "91f2f68afbfc8c059f7a8b9b9343131b",
@@ -1349,7 +1460,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1384,6 +1495,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 401: "
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 401: "
         }
@@ -1425,7 +1541,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1460,6 +1576,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 403: Forbidden"
         }
@@ -1472,7 +1593,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1509,6 +1630,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "html page"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "html page"
         }
       ]
     },
@@ -1518,11 +1644,11 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 寳盒📚在线",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -1573,6 +1699,13 @@
           "kind": "single",
           "count": 77,
           "latency": 161
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 77,
+          "latency": 133
         }
       ],
       "sig": "e07fd37faeea0adff76061e57cbff928",
@@ -1584,11 +1717,11 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 挺好📚在线",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -1639,6 +1772,13 @@
           "kind": "single",
           "count": 48,
           "latency": 1089
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 48,
+          "latency": 909
         }
       ],
       "sig": "9fed7fdee7403b2d7646c97d4ff0e4de"
@@ -1650,7 +1790,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1685,6 +1825,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error [Errno 104] Connection reset by peer>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error [Errno 104] Connection reset by peer>"
         }
@@ -1697,7 +1842,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1732,6 +1877,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 404: Not Found"
         }
@@ -1744,7 +1894,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1779,6 +1929,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -1791,7 +1946,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1826,6 +1981,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 423: Locked"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 423: Locked"
         }
@@ -1838,7 +1998,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1873,6 +2033,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 423: Locked"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 423: Locked"
         }
@@ -1885,7 +2050,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1920,6 +2085,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -1932,7 +2102,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -1967,6 +2137,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 404: Not Found"
         }
@@ -1979,7 +2154,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2014,6 +2189,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 403: Forbidden"
         }
@@ -2026,7 +2206,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2061,6 +2241,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 403: Forbidden"
         }
@@ -2073,7 +2258,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2110,6 +2295,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "HTTP Error 403: Forbidden"
         }
       ]
     },
@@ -2119,11 +2309,11 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 月光📚在线",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -2174,6 +2364,13 @@
           "kind": "single",
           "count": 77,
           "latency": 133
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 77,
+          "latency": 56
         }
       ],
       "sig": "151cb439ebe58759bc6894910121f7ac",
@@ -2186,7 +2383,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2223,6 +2420,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -2232,11 +2434,11 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 小凯📚在线",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -2287,6 +2489,13 @@
           "kind": "single",
           "count": 28,
           "latency": 951
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 28,
+          "latency": 927
         }
       ],
       "sig": "c0887d5040e31eb7162fa9f95dd18b66",
@@ -2299,7 +2508,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2334,6 +2543,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
@@ -2346,7 +2560,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2381,6 +2595,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "html page"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "html page"
         }
@@ -2393,7 +2612,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2428,6 +2647,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 404: Not Found"
         }
@@ -2440,7 +2664,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2477,6 +2701,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "html page"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "html page"
         }
       ]
     },
@@ -2487,7 +2716,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2524,6 +2753,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "<urlopen error timed out>"
         }
       ]
     },
@@ -2534,7 +2768,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2569,6 +2803,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "html page"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "html page"
         }
@@ -2581,7 +2820,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2616,6 +2855,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 404: Not Found"
         }
@@ -2628,7 +2872,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2663,6 +2907,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
@@ -2675,7 +2924,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2712,6 +2961,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
       ]
     },
@@ -2721,11 +2975,11 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > CandyMu📚在线",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -2776,6 +3030,13 @@
           "kind": "single",
           "count": 64,
           "latency": 257
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 64,
+          "latency": 245
         }
       ],
       "sig": "dd61c94c69fffc757176802915d7cc31",
@@ -2788,7 +3049,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2823,6 +3084,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 404: Not Found"
         }
@@ -2835,7 +3101,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2872,6 +3138,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "HTTP Error 404: Not Found"
         }
       ]
     },
@@ -2881,12 +3152,9 @@
       "origin": "多仓:GitHub聚合多仓 > 拾光多仓 > 请勿贩卖📚在线",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 3,
-      "streak_fail": 0,
-      "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
-      ],
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
       "history": [
         {
           "date": "2026-12-25",
@@ -2934,6 +3202,11 @@
           "kind": "single",
           "count": 19,
           "latency": 443
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "<urlopen error timed out>"
         }
       ],
       "sig": "ee00039e32b28b42a083295a55a926bb",
@@ -2946,7 +3219,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -2981,6 +3254,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 403: Forbidden"
         }
@@ -2993,7 +3271,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3028,6 +3306,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 403: Forbidden"
         }
@@ -3040,7 +3323,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3075,6 +3358,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
@@ -3087,7 +3375,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3122,6 +3410,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 403: Forbidden"
         }
@@ -3134,7 +3427,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3171,6 +3464,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 403: Forbidden"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "HTTP Error 403: Forbidden"
         }
       ]
     },
@@ -3180,11 +3478,11 @@
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀讴歌线路",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 5,
+      "streak_pass": 6,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -3231,9 +3529,16 @@
           "kind": "single",
           "count": 12,
           "latency": 2972
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 12,
+          "latency": 328
         }
       ],
-      "sig": "09de950c6423ba3ef2b0b284d1508e64",
+      "sig": "3748c856da8af02b08d2c49ec47faa49",
       "promoted_at": "2026-12-26"
     },
     "https://hb.xyyh.online/tvbox": {
@@ -3243,7 +3548,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3278,6 +3583,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
@@ -3290,7 +3600,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3325,6 +3635,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 404: Not Found"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 404: Not Found"
         }
@@ -3337,7 +3652,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3372,6 +3687,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -3384,7 +3704,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3419,6 +3739,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "HTTP Error 401: "
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "HTTP Error 401: "
         }
@@ -3431,7 +3756,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3466,6 +3791,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
@@ -3478,7 +3808,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3515,6 +3845,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "<urlopen error [Errno -2] Name or service not known>"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "<urlopen error [Errno -2] Name or service not known>"
         }
       ]
     },
@@ -3524,11 +3859,11 @@
       "origin": "多仓:GitHub聚合多仓 > 挺好分享多仓 > 🚀高天流云",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -3579,6 +3914,13 @@
           "kind": "single",
           "count": 298,
           "latency": 113
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 298,
+          "latency": 47
         }
       ],
       "sig": "4cd9bf66c5dc7cc29dc3797961952416",
@@ -3591,7 +3933,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3626,6 +3968,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error [Errno 111] Connection refused>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error [Errno 111] Connection refused>"
         }
@@ -3638,7 +3985,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3673,6 +4020,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "<urlopen error [Errno 111] Connection refused>"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "<urlopen error [Errno 111] Connection refused>"
         }
@@ -3685,7 +4037,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3720,6 +4072,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -3848,7 +4205,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3883,6 +4240,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -3924,7 +4286,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -3959,6 +4321,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -4085,12 +4452,12 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/单仓聚合.json",
       "origin": "聚合仓:Lightconer/tvbox-ysc-config/output",
       "first_seen": "2026-12-25",
-      "status": "watching",
-      "streak_pass": 7,
+      "status": "promoted",
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -4141,9 +4508,17 @@
           "kind": "single",
           "count": 624,
           "latency": 1580
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 624,
+          "latency": 138
         }
       ],
-      "sig": "2a7ad51fec6de1e5823bc7f48c97ce09"
+      "sig": "2a7ad51fec6de1e5823bc7f48c97ce09",
+      "promoted_at": "2026-12-29"
     },
     "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/aowu.json": {
       "name": "aowu",
@@ -4151,9 +4526,11 @@
       "origin": "GitHub:xycvip/tvbox-ysc-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -4201,9 +4578,16 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 88,
+          "latency": 128
         }
       ],
-      "sig": "a8b9399f55d59688c5f2123a1dd73f8a"
+      "sig": "8bdf9569b2daed8e01c1a6c53e89cccf"
     },
     "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/baohe.json": {
       "name": "baohe",
@@ -4211,11 +4595,11 @@
       "origin": "GitHub:xycvip/tvbox-ysc-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -4266,6 +4650,13 @@
           "kind": "single",
           "count": 70,
           "latency": 148
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 70,
+          "latency": 153
         }
       ],
       "sig": "a271a63c3aba70a728b14cf8ac25d0b2"
@@ -4305,11 +4696,11 @@
       "origin": "GitHub:xycvip/tvbox-ysc-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -4360,6 +4751,13 @@
           "kind": "single",
           "count": 43,
           "latency": 1056
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 43,
+          "latency": 132
         }
       ],
       "sig": "c83b68639b81a4b9ef22bb8d9d6d4e89"
@@ -4516,7 +4914,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -4553,6 +4951,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -4562,9 +4965,11 @@
       "origin": "GitHub:aa3151036158/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -4612,6 +5017,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 207,
+          "latency": 147
         }
       ],
       "sig": "18f35ce3b8893c12cf84a97ba39e2c3e"
@@ -4623,7 +5035,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -4660,6 +5072,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -4756,9 +5173,11 @@
       "origin": "GitHub:kousei416/tvbox-ysc-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -4806,6 +5225,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 12,
+          "latency": 140
         }
       ],
       "sig": "5bc1fee05a83bc726bab572bcdda7a68"
@@ -4817,7 +5243,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -4854,6 +5280,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -4922,7 +5353,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -4959,6 +5390,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "too few sites (3)"
         }
       ]
     },
@@ -4969,7 +5405,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -5006,6 +5442,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -5044,11 +5485,11 @@
       "origin": "GitHub:junhong044/tvbox-ysc-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -5099,6 +5540,13 @@
           "kind": "single",
           "count": 16,
           "latency": 335
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 16,
+          "latency": 147
         }
       ],
       "sig": "4be9b443d640451a6f0e5c2abcb07159"
@@ -5226,7 +5674,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -5263,6 +5711,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -5272,9 +5725,11 @@
       "origin": "GitHub:freeformgrit/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -5322,6 +5777,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 54,
+          "latency": 169
         }
       ],
       "sig": "ffe1a9f55415b52256d550896f388f48"
@@ -5332,11 +5794,11 @@
       "origin": "GitHub:freeformgrit/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -5387,6 +5849,13 @@
           "kind": "multi",
           "count": 32,
           "latency": 275
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 32,
+          "latency": 143
         }
       ],
       "sig": "f1b504e07e3b4c3f4303cd48f22d2b62"
@@ -5397,9 +5866,11 @@
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -5447,6 +5918,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 165,
+          "latency": 207
         }
       ],
       "sig": "4b74d5b3023cefb8fc334a7f0dde2c16"
@@ -5537,11 +6015,11 @@
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -5592,9 +6070,16 @@
           "kind": "single",
           "count": 101,
           "latency": 121
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 100,
+          "latency": 154
         }
       ],
-      "sig": "148b11ecbc57a035cddbf124daf21b79"
+      "sig": "4d9572d5e581a80718e0c9c85a6a68eb"
     },
     "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json": {
       "name": "gao_js",
@@ -5602,9 +6087,11 @@
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -5652,6 +6139,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 298,
+          "latency": 155
         }
       ],
       "sig": "a4ff218d77b385709454298384012a91"
@@ -5662,9 +6156,11 @@
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -5712,6 +6208,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 68,
+          "latency": 119
         }
       ],
       "sig": "2d2a631f35d99769f87e3502b124d2ee"
@@ -5722,11 +6225,11 @@
       "origin": "GitHub:jeffwxg118-beep/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -5777,6 +6280,13 @@
           "kind": "multi",
           "count": 7,
           "latency": 283
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 7,
+          "latency": 238
         }
       ],
       "sig": "c2767734d607e1fdd28fdf54b9f5cc35"
@@ -5788,7 +6298,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -5825,6 +6335,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -5834,9 +6349,11 @@
       "origin": "GitHub:xingheyewang/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -5884,6 +6401,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 76,
+          "latency": 296
         }
       ],
       "sig": "120c244667c0de716904630b04d0ae18"
@@ -5895,7 +6419,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -5932,6 +6456,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -5941,11 +6470,11 @@
       "origin": "GitHub:xingheyewang/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -5996,6 +6525,13 @@
           "kind": "single",
           "count": 400,
           "latency": 297
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 400,
+          "latency": 142
         }
       ],
       "sig": "3d4cbf66a35b54ca500b7302d926822e"
@@ -6007,7 +6543,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -6044,6 +6580,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -6054,7 +6595,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 7,
+      "streak_fail": 8,
       "days_ok": [],
       "history": [
         {
@@ -6091,6 +6632,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -6099,12 +6645,12 @@
       "url": "https://raw.githubusercontent.com/Zhufei8889/yingshicang-config/main/output/config.json",
       "origin": "GitHub:Zhufei8889/yingshicang-config",
       "first_seen": "2026-12-25",
-      "status": "watching",
-      "streak_pass": 7,
+      "status": "promoted",
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -6155,9 +6701,17 @@
           "kind": "single",
           "count": 960,
           "latency": 495
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 960,
+          "latency": 207
         }
       ],
-      "sig": "87aa95fb8f8ae106878cbed8b0b91b7c"
+      "sig": "87aa95fb8f8ae106878cbed8b0b91b7c",
+      "promoted_at": "2026-12-29"
     },
     "https://raw.githubusercontent.com/Zhufei8889/yingshicang-config/main/output/dxawi0.json": {
       "name": "dxawi0",
@@ -6303,9 +6857,11 @@
       "origin": "GitHub:Zhufei8889/yingshicang-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -6353,6 +6909,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 8,
+          "latency": 126
         }
       ],
       "sig": "1ed48ad6747b87dea39c0497ee56c630"
@@ -6588,11 +7151,11 @@
       "origin": "GitHub:1333555777/workbuddy-ysc-config",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -6643,6 +7206,13 @@
           "kind": "single",
           "count": 614,
           "latency": 58
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 614,
+          "latency": 51
         }
       ],
       "sig": "83188b70721c4383159e1c874e77152f",
@@ -6683,11 +7253,11 @@
       "origin": "GitHub:1333555777/workbuddy-ysc-config",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -6738,6 +7308,13 @@
           "kind": "single",
           "count": 50,
           "latency": 258
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 50,
+          "latency": 39
         }
       ],
       "sig": "7a18855ee11a78c8f6bbc4f0e80be6fd",
@@ -6749,11 +7326,11 @@
       "origin": "GitHub:1333555777/workbuddy-ysc-config",
       "first_seen": "2026-12-25",
       "status": "promoted",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -6804,6 +7381,13 @@
           "kind": "single",
           "count": 127,
           "latency": 638
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 127,
+          "latency": 42
         }
       ],
       "sig": "7c332e3f9ee508333c899f1bacd942e8",
@@ -6844,9 +7428,11 @@
       "origin": "GitHub:akiivi/libretv-sources",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -6894,6 +7480,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 6,
+          "latency": 151
         }
       ],
       "sig": "0e0708fdc5eeff2c7aec6928a42fc5b2"
@@ -6932,12 +7525,12 @@
       "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/cainisi.json",
       "origin": "GitHub:ccttyylab/ys-sources",
       "first_seen": "2026-12-25",
-      "status": "watching",
-      "streak_pass": 7,
+      "status": "promoted",
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -6988,9 +7581,17 @@
           "kind": "single",
           "count": 37,
           "latency": 322
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 37,
+          "latency": 200
         }
       ],
-      "sig": "a4c88fffd153acae6231f77009f74340"
+      "sig": "a4c88fffd153acae6231f77009f74340",
+      "promoted_at": "2026-12-29"
     },
     "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/fantaiying.json": {
       "name": "fantaiying",
@@ -6998,11 +7599,11 @@
       "origin": "GitHub:ccttyylab/ys-sources",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -7053,6 +7654,13 @@
           "kind": "single",
           "count": 53,
           "latency": 289
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 53,
+          "latency": 176
         }
       ],
       "sig": "9810efac6d4af70a6ff7621d785073fa"
@@ -7092,11 +7700,11 @@
       "origin": "GitHub:ccttyylab/ys-sources",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -7147,6 +7755,13 @@
           "kind": "single",
           "count": 29,
           "latency": 161
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 29,
+          "latency": 194
         }
       ],
       "sig": "3ad88e4b6648b982df030952a1ca912a"
@@ -7157,11 +7772,11 @@
       "origin": "GitHub:ccttyylab/ys-sources",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 7,
+      "streak_pass": 8,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -7212,6 +7827,13 @@
           "kind": "single",
           "count": 36,
           "latency": 230
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 36,
+          "latency": 206
         }
       ],
       "sig": "ea70c10064bbd77469a4aed9fe03d671"
@@ -7223,7 +7845,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 5,
+      "streak_fail": 6,
       "days_ok": [],
       "history": [
         {
@@ -7248,6 +7870,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -7260,7 +7887,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 5,
+      "streak_fail": 6,
       "days_ok": [],
       "history": [
         {
@@ -7287,6 +7914,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -7297,7 +7929,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 5,
+      "streak_fail": 6,
       "days_ok": [],
       "history": [
         {
@@ -7322,6 +7954,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -7334,7 +7971,7 @@
       "first_seen": "2026-12-25",
       "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 5,
+      "streak_fail": 6,
       "days_ok": [],
       "history": [
         {
@@ -7361,6 +7998,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -7391,12 +8033,12 @@
       "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/aggregate.json",
       "origin": "GitHub:JianghaoPi/my-tvbox-sources",
       "first_seen": "2026-12-25",
-      "status": "watching",
-      "streak_pass": 4,
+      "status": "promoted",
+      "streak_pass": 5,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -7426,9 +8068,17 @@
           "kind": "single",
           "count": 153,
           "latency": 419
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 153,
+          "latency": 151
         }
       ],
-      "sig": "ecd044efdf2de6d00bcd9bb174f65202"
+      "sig": "ecd044efdf2de6d00bcd9bb174f65202",
+      "promoted_at": "2026-12-29"
     },
     "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/fantaiying.json": {
       "name": "fantaiying",
@@ -7479,9 +8129,9 @@
       "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/fongmi.json",
       "origin": "GitHub:JianghaoPi/my-tvbox-sources",
       "first_seen": "2026-12-25",
-      "status": "watching",
+      "status": "retired",
       "streak_pass": 0,
-      "streak_fail": 4,
+      "streak_fail": 5,
       "days_ok": [],
       "history": [
         {
@@ -7503,6 +8153,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "too few sites (2)"
         }
       ]
     },
@@ -7534,11 +8189,11 @@
       "origin": "GitHub:lcy0330/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 4,
+      "streak_pass": 5,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -7568,6 +8223,13 @@
           "kind": "single",
           "count": 234,
           "latency": 418
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 234,
+          "latency": 147
         }
       ],
       "sig": "529bd56058e5c70df88a5d2bc70168ce"
@@ -7578,11 +8240,11 @@
       "origin": "GitHub:lcy0330/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 4,
+      "streak_pass": 5,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -7612,6 +8274,13 @@
           "kind": "multi",
           "count": 12,
           "latency": 116
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 12,
+          "latency": 133
         }
       ],
       "sig": "e1329fec9c388bc8a7d898c8f6aa3c6f"
@@ -7622,11 +8291,11 @@
       "origin": "GitHub:lcy0330/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 4,
+      "streak_pass": 5,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -7656,6 +8325,13 @@
           "kind": "single",
           "count": 77,
           "latency": 142
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 77,
+          "latency": 129
         }
       ],
       "sig": "33f1c948bc9e3816907d4b44c508d632"
@@ -7666,9 +8342,11 @@
       "origin": "GitHub:lcy0330/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -7695,6 +8373,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 135,
+          "latency": 126
         }
       ],
       "sig": "e458d03dd6481720f449318e0420628b"
@@ -7705,9 +8390,11 @@
       "origin": "GitHub:lcy0330/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -7734,6 +8421,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 54,
+          "latency": 152
         }
       ],
       "sig": "0473b04eee364f6d72ae44563274663b"
@@ -7744,9 +8438,11 @@
       "origin": "GitHub:lcy0330/tvbox-config",
       "first_seen": "2026-12-25",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-25",
@@ -7773,6 +8469,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 32,
+          "latency": 150
         }
       ],
       "sig": "24648ab3be68328d6d901ae29cc368d4"
@@ -7783,9 +8486,11 @@
       "origin": "GitHub:clvr024/tvbox-pub",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-26",
@@ -7805,6 +8510,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 5,
+          "latency": 177
         }
       ],
       "sig": "2a7dd2382cdba4ef560372b18d3eb1d3"
@@ -7816,7 +8528,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -7833,6 +8545,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -7842,9 +8559,11 @@
       "origin": "GitHub:kygsmsc/tvbox-config",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-26",
@@ -7864,6 +8583,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 76,
+          "latency": 177
         }
       ],
       "sig": "3ba9a56bd619a53fe5c4536f06a9021d"
@@ -7875,7 +8601,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -7892,6 +8618,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -7901,11 +8632,11 @@
       "origin": "GitHub:kygsmsc/tvbox-config",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 3,
+      "streak_pass": 4,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -7928,6 +8659,13 @@
           "kind": "single",
           "count": 400,
           "latency": 134
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 400,
+          "latency": 169
         }
       ],
       "sig": "d0ac8e5eefbf1f0ba6ccc61e7d3f235a"
@@ -7939,7 +8677,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -7956,6 +8694,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -7966,7 +8709,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -7983,6 +8726,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -7993,7 +8741,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8008,6 +8756,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -8020,7 +8773,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8037,6 +8790,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8047,7 +8805,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8062,6 +8820,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -8074,7 +8837,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8091,6 +8854,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8101,7 +8869,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8116,6 +8884,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -8128,7 +8901,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8145,6 +8918,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8154,9 +8932,11 @@
       "origin": "GitHub:jovian-zhibai/tvbox-sync-config",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-26",
@@ -8176,6 +8956,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 126,
+          "latency": 163
         }
       ],
       "sig": "3b585c7eb1b8c46ae00a6f1fc102477b"
@@ -8187,7 +8974,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8204,6 +8991,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8213,9 +9005,11 @@
       "origin": "GitHub:ailin5204/tvbox-hub",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-26",
@@ -8235,6 +9029,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 4,
+          "latency": 143
         }
       ],
       "sig": "1081ae30df33feb58cc5c34fa48579f2"
@@ -8289,11 +9090,11 @@
       "origin": "GitHub:58285474/tvbox",
       "first_seen": "2026-12-26",
       "status": "promoted",
-      "streak_pass": 3,
+      "streak_pass": 4,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -8316,6 +9117,13 @@
           "kind": "single",
           "count": 93,
           "latency": 282
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 93,
+          "latency": 34
         }
       ],
       "sig": "760928bda90e7c9d477f5998ed47115f",
@@ -8327,11 +9135,11 @@
       "origin": "GitHub:58285474/tvbox",
       "first_seen": "2026-12-26",
       "status": "promoted",
-      "streak_pass": 3,
+      "streak_pass": 4,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -8354,6 +9162,13 @@
           "kind": "single",
           "count": 48,
           "latency": 907
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 48,
+          "latency": 29
         }
       ],
       "sig": "16a4a2c779b0566a0a7e0b2ee7f6349c",
@@ -8365,9 +9180,11 @@
       "origin": "GitHub:58285474/tvbox",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-26",
@@ -8387,9 +9204,16 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 124,
+          "latency": 150
         }
       ],
-      "sig": "b7e90cc7c3743386d8ae7a635fd214b3"
+      "sig": "fb7d5ac2795b201bbb215370b1a85344"
     },
     "https://raw.githubusercontent.com/58285474/tvbox/main/output/fantaiying.json": {
       "name": "fantaiying",
@@ -8397,9 +9221,11 @@
       "origin": "GitHub:58285474/tvbox",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-26",
@@ -8419,6 +9245,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 49,
+          "latency": 139
         }
       ],
       "sig": "ba7e4ee545e98c04ea190d3ab681b4dd"
@@ -8429,9 +9262,11 @@
       "origin": "GitHub:devatvmo/tvbox-subscription",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 0,
-      "streak_fail": 1,
-      "days_ok": [],
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
       "history": [
         {
           "date": "2026-12-26",
@@ -8451,6 +9286,13 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 152,
+          "latency": 173
         }
       ],
       "sig": "2488e5572d0726d0e378aab3e66daa87"
@@ -8462,7 +9304,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8479,6 +9321,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8488,11 +9335,11 @@
       "origin": "GitHub:devatvmo/tvbox-subscription",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 3,
+      "streak_pass": 4,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -8515,6 +9362,13 @@
           "kind": "single",
           "count": 77,
           "latency": 171
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 77,
+          "latency": 145
         }
       ],
       "sig": "614ccac0726fe62ecc545e4b64c69de5"
@@ -8526,7 +9380,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8543,6 +9397,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8553,7 +9412,7 @@
       "first_seen": "2026-12-26",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 3,
+      "streak_fail": 4,
       "days_ok": [],
       "history": [
         {
@@ -8570,6 +9429,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8579,11 +9443,11 @@
       "origin": "GitHub:devatvmo/tvbox-subscription",
       "first_seen": "2026-12-26",
       "status": "watching",
-      "streak_pass": 3,
+      "streak_pass": 4,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -8606,6 +9470,13 @@
           "kind": "single",
           "count": 220,
           "latency": 994
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "single",
+          "count": 220,
+          "latency": 165
         }
       ],
       "sig": "cf7f106703f7c2759027ffbefbdba6c9"
@@ -8616,11 +9487,11 @@
       "origin": "GitHub:fanyang8013/tvbox-auto",
       "first_seen": "2026-12-27",
       "status": "watching",
-      "streak_pass": 2,
+      "streak_pass": 3,
       "streak_fail": 0,
       "days_ok": [
-        "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "history": [
         {
@@ -8636,6 +9507,13 @@
           "kind": "multi",
           "count": 8,
           "latency": 161
+        },
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 8,
+          "latency": 194
         }
       ],
       "sig": "3e0410d37854df1e07e55fa6ee560f34"
@@ -8647,7 +9525,7 @@
       "first_seen": "2026-12-27",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "history": [
         {
@@ -8659,6 +9537,11 @@
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8669,7 +9552,7 @@
       "first_seen": "2026-12-27",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 2,
+      "streak_fail": 3,
       "days_ok": [],
       "history": [
         {
@@ -8679,6 +9562,11 @@
         },
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -8691,13 +9579,18 @@
       "first_seen": "2026-12-28",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 1,
+      "streak_fail": 2,
       "days_ok": [],
       "history": [
         {
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8708,11 +9601,16 @@
       "first_seen": "2026-12-28",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 1,
+      "streak_fail": 2,
       "days_ok": [],
       "history": [
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -8725,11 +9623,16 @@
       "first_seen": "2026-12-28",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 1,
+      "streak_fail": 2,
       "days_ok": [],
       "history": [
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -8742,11 +9645,16 @@
       "first_seen": "2026-12-28",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 1,
+      "streak_fail": 2,
       "days_ok": [],
       "history": [
         {
           "date": "2026-12-28",
+          "ok": false,
+          "reason": "not a tvbox config"
+        },
+        {
+          "date": "2026-12-29",
           "ok": false,
           "reason": "not a tvbox config"
         }
@@ -8759,13 +9667,18 @@
       "first_seen": "2026-12-28",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 1,
+      "streak_fail": 2,
       "days_ok": [],
       "history": [
         {
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
     },
@@ -8776,16 +9689,82 @@
       "first_seen": "2026-12-28",
       "status": "watching",
       "streak_pass": 0,
-      "streak_fail": 1,
+      "streak_fail": 2,
       "days_ok": [],
       "history": [
         {
           "date": "2026-12-28",
           "ok": false,
           "reason": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "not a tvbox config"
         }
       ]
+    },
+    "https://raw.githubusercontent.com/s1219832909-crypto/my-tv-config/main/auto_multi.json": {
+      "name": "auto_multi",
+      "url": "https://raw.githubusercontent.com/s1219832909-crypto/my-tv-config/main/auto_multi.json",
+      "origin": "GitHub:s1219832909-crypto/my-tv-config",
+      "first_seen": "2026-12-29",
+      "status": "watching",
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 7,
+          "latency": 166
+        }
+      ],
+      "sig": "c7a04b6068afc0004d854c51062c1473"
+    },
+    "https://raw.githubusercontent.com/s1219832909-crypto/my-tv-config/main/multi.json": {
+      "name": "multi",
+      "url": "https://raw.githubusercontent.com/s1219832909-crypto/my-tv-config/main/multi.json",
+      "origin": "GitHub:s1219832909-crypto/my-tv-config",
+      "first_seen": "2026-12-29",
+      "status": "watching",
+      "streak_pass": 0,
+      "streak_fail": 1,
+      "days_ok": [],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "ok": false,
+          "reason": "too few urls (2)"
+        }
+      ]
+    },
+    "https://raw.githubusercontent.com/foxfox123/tv-keep/main/dist/multi.json": {
+      "name": "multi",
+      "url": "https://raw.githubusercontent.com/foxfox123/tv-keep/main/dist/multi.json",
+      "origin": "GitHub:foxfox123/tv-keep",
+      "first_seen": "2026-12-29",
+      "status": "watching",
+      "streak_pass": 1,
+      "streak_fail": 0,
+      "days_ok": [
+        "2026-12-29"
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "ok": true,
+          "kind": "multi",
+          "count": 20,
+          "latency": 189
+        }
+      ],
+      "sig": "65dc095c701ff90f814a1183d26200d8"
     }
   },
-  "updated_at": "2026-12-28 06:45:36"
+  "updated_at": "2026-12-29 10:09:22"
 }

@@ -1,72 +1,64 @@
 {
   "urls": [
     {
+      "name": "cainisi",
+      "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/cainisi.json"
+    },
+    {
       "name": "jiajia_jieluntan",
       "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_jieluntan.json"
-    },
-    {
-      "name": "🚀高天流云",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
-    },
-    {
-      "name": "心魔",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
-    },
-    {
-      "name": "CandyMu",
-      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
-    },
-    {
-      "name": "月光",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json"
-    },
-    {
-      "name": "dongli",
-      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dongli.json"
-    },
-    {
-      "name": "Clun",
-      "url": "https://clun.top/box.json"
-    },
-    {
-      "name": "jiajia_xiaosha",
-      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_xiaosha.json"
-    },
-    {
-      "name": "寳盒",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
-    },
-    {
-      "name": "all",
-      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/all.json"
     },
     {
       "name": "dxawi",
       "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json"
     },
     {
-      "name": "小盒子单仓",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json"
+      "name": "CandyMu",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
     },
     {
-      "name": "肥猫",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json"
+      "name": "心魔",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
     },
     {
-      "name": "王二小",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json"
+      "name": "dongli",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dongli.json"
     },
     {
-      "name": "小马",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json"
+      "name": "jiajia_xiaosha",
+      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/jiajia_xiaosha.json"
+    },
+    {
+      "name": "月光",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json"
+    },
+    {
+      "name": "🚀高天流云",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "寳盒",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
+    },
+    {
+      "name": "老刘备",
+      "url": "https://raw.liucn.cc/box/m.json"
+    },
+    {
+      "name": "all",
+      "url": "https://raw.githubusercontent.com/1333555777/workbuddy-ysc-config/main/output/all.json"
+    },
+    {
+      "name": "单仓聚合",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/单仓聚合.json"
+    },
+    {
+      "name": "Clun",
+      "url": "https://clun.top/box.json"
     },
     {
       "name": "老刘备",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json"
-    },
-    {
-      "name": "讴歌",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json"
     },
     {
       "name": "小盒子4K",
@@ -77,8 +69,40 @@
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json"
     },
     {
-      "name": "老刘备",
-      "url": "https://raw.liucn.cc/box/m.json"
+      "name": "王二小",
+      "url": "https://d.kstore.dev/download/9280/wex.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json"
+    },
+    {
+      "name": "config",
+      "url": "https://raw.githubusercontent.com/Zhufei8889/yingshicang-config/main/output/config.json"
+    },
+    {
+      "name": "肥猫",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json"
+    },
+    {
+      "name": "讴歌",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json"
+    },
+    {
+      "name": "小凯",
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json"
+    },
+    {
+      "name": "小盒子单仓",
+      "url": "http://xhztv.top/xhz"
+    },
+    {
+      "name": "aggregate",
+      "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/aggregate.json"
+    },
+    {
+      "name": "王二小",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json"
     },
     {
       "name": "VIP",
@@ -86,31 +110,23 @@
     },
     {
       "name": "小盒子单仓",
-      "url": "http://xhztv.top/xhz"
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json"
     },
     {
       "name": "肥猫",
       "url": "http://肥猫.net/tv"
     },
     {
-      "name": "请勿贩卖",
-      "url": "http://zhangqun1818.serv00.net/zq/api.json"
-    },
-    {
-      "name": "小凯",
-      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json"
-    },
-    {
       "name": "🚀讴歌线路",
       "url": "http://tv.nxog.top/m/111.php?ou=公众号欧歌"
     },
     {
-      "name": "小马",
-      "url": "https://szyyds.cn/tv/x.json"
+      "name": "俊佬",
+      "url": "http://home.jundie.top:81/top98.json"
     },
     {
-      "name": "王二小",
-      "url": "https://d.kstore.dev/download/9280/wex.json"
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json"
     }
   ]
 }
