@@ -1,8 +1,6 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
 #EXTINF:-1 group-title="Religious" tvg-logo="https://i.imgur.com/zagVLQH.png",ABN China (720p)
 https://mediaserver.abnvideos.com/streams/abnchina.m3u8
-#EXTINF:-1 group-title="Religious" tvg-logo="https://i.imgur.com/EpTsFVu.png",Ando TV (1080p)
-http://play.kankanlive.com/live/1711956137852982.m3u8
 #EXTINF:-1 group-title="Religious" tvg-logo="https://i.imgur.com/qKLEGU7.png",Angel TV Chinese (720p)
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
 #EXTINF:-1 group-title="Undefined" tvg-logo="https://i.imgur.com/gDn101f.png",Anhui TV (1080p)
@@ -15,8 +13,6 @@ http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
 #EXTINF:-1 group-title="Undefined" tvg-logo="https://i.imgur.com/XCTZkoq.png",VoA TV China (1080p)
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
-#EXTINF:-1 group-title="Undefined" tvg-logo="https://i.imgur.com/vDwOXvz.png",Xiamen Star TV China
-http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 #EXTINF:-1 group-title="Undefined" tvg-logo="https://i.imgur.com/JJw1Ndc.png",Xinjiang TV 8
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 group-title="Undefined" tvg-logo="https://i.imgur.com/V0v3ST5.png",Xizang TV Chinese
@@ -63,8 +59,6 @@ http://198.204.240.250:82/live/cctv4k.m3u8
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/WqM6xnF.png",Dragon TV International
 https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/oNM7aiL.png",Fujian Straits TV
-http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/ff3KQXp.png",Guangzhou TV
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/nkcKCdr.png",Guizhou TV (2160p)
@@ -79,6 +73,8 @@ http://110.185.237.164:8888/hls/30/index.m3u8
 http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg",Siping TV
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/896132Z.png",TV BRICS Chinese (1080p)
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg",Yanbian Cinese Comprehensive Channel [Not 24/7]
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg",Yichang Sanxia General Channel
@@ -87,8 +83,6 @@ https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 group-title="Kids" tvg-logo="https://i.imgur.com/c5SXW7i.png",CCTV-14 HD (1080p)
 http://74.91.26.218:82/live/cctv14hd.m3u8
-#EXTINF:-1 group-title="Kids" tvg-logo="https://i.imgur.com/0lhiBNa.png",Fujian Children's Channel
-http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 group-title="Business" tvg-logo="https://i.imgur.com/ILamhwU.png",CCTV-2 (720p)
 http://74.91.26.218:82/live/cctv2hd.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://i.imgur.com/iFlkIuw.png",CCTV-3 (720p)
@@ -149,7 +143,5 @@ http://74.91.26.218:82/live/cctv17hd.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 #EXTINF:-1 group-title="Documentary;Education" tvg-logo="https://i.imgur.com/nkXzRJ6.png",CETV-3
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
-#EXTINF:-1 group-title="Legislative" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg",Hunan Politics & Law Channel
-https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
 #EXTINF:-1 group-title="Travel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg",Yichang Sanxia Travel & Life Channel
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8

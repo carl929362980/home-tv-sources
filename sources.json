@@ -112,6 +112,26 @@
     {
       "name": "cainisi",
       "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/cainisi.json"
+    },
+    {
+      "name": "fantaiying",
+      "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/fantaiying.json"
+    },
+    {
+      "name": "hezimii",
+      "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/hezimii.json"
+    },
+    {
+      "name": "jianpian",
+      "url": "https://raw.githubusercontent.com/ccttyylab/ys-sources/main/output/jianpian.json"
+    },
+    {
+      "name": "cms",
+      "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/cms.json"
+    },
+    {
+      "name": "tvbox",
+      "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/tvbox.json"
     }
   ],
   "upstream_multi": [],
