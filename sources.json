@@ -152,6 +152,26 @@
     {
       "name": "tvbox-multi",
       "url": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/tvbox-multi.json"
+    },
+    {
+      "name": "citong",
+      "url": "https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03-tv-config/multi/citong.json"
+    },
+    {
+      "name": "fantaiying-3",
+      "url": "https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03-tv-config/multi/fantaiying.json"
+    },
+    {
+      "name": "feimao",
+      "url": "https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03-tv-config/multi/feimao.json"
+    },
+    {
+      "name": "ouge",
+      "url": "https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03-tv-config/multi/ouge.json"
+    },
+    {
+      "name": "multi-2",
+      "url": "https://raw.githubusercontent.com/akiivi/libretv-sources/main/multi.json"
     }
   ],
   "upstream_multi": [],
