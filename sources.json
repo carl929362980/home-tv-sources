@@ -132,6 +132,26 @@
     {
       "name": "tvbox",
       "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/tvbox.json"
+    },
+    {
+      "name": "easy",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/easy.json"
+    },
+    {
+      "name": "fantaiying-2",
+      "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/fantaiying.json"
+    },
+    {
+      "name": "multi",
+      "url": "https://raw.githubusercontent.com/Zhufei8889/yingshicang-config/main/output/multi.json"
+    },
+    {
+      "name": "sige",
+      "url": "https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/sige.json"
+    },
+    {
+      "name": "tvbox-multi",
+      "url": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/tvbox-multi.json"
     }
   ],
   "upstream_multi": [],
