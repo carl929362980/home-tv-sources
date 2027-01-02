@@ -172,6 +172,26 @@
     {
       "name": "multi-2",
       "url": "https://raw.githubusercontent.com/akiivi/libretv-sources/main/multi.json"
+    },
+    {
+      "name": "multi-3",
+      "url": "https://raw.githubusercontent.com/clvr024/tvbox-pub/main/sub/multi.json"
+    },
+    {
+      "name": "adult_cms",
+      "url": "https://raw.githubusercontent.com/devatvmo/tvbox-subscription/main/output/adult_cms.json"
+    },
+    {
+      "name": "multi-4",
+      "url": "https://raw.githubusercontent.com/fanyang8013/tvbox-auto/main/dist/multi.json"
+    },
+    {
+      "name": "multi-5",
+      "url": "https://raw.githubusercontent.com/foxfox123/tv-keep/main/dist/multi.json"
+    },
+    {
+      "name": "shiguang",
+      "url": "https://raw.githubusercontent.com/freeformgrit/tvbox-config/main/output/shiguang.json"
     }
   ],
   "upstream_multi": [],
